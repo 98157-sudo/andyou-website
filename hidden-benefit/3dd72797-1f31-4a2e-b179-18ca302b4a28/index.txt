@@ -1,0 +1,30 @@
+1:"$Sreact.fragment"
+2:"/andyou-website/_next/static/chunks/31sbu18622s5f.js"
+3:I[49830,["$2"],"default"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:I[22016,["$2"],""]
+7:I[32563,["$2"],"default"]
+d:I[97367,["$2"],"OutletBoundary"]
+e:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$2"],"$10"]
+13:"MetadataBoundary"
+14:I[97367,["$2"],"$13"]
+16:I[68027,["$2"],"default",1]
+:HL["/andyou-website/_next/static/chunks/25swkrofsi_x5.css","style"]
+:HL["https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css","style"]
+9:X
+b:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$Lc",[["$","script","script-0",{"src":"/andyou-website/_next/static/chunks/0wj93hbuw84x1.js","async":true,"nonce":"$undefined"}]],["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":false,"v":null}}]]
+a:[["children",{"s":{"n":"id","t":"d","k":"3dd72797-1f31-4a2e-b179-18ca302b4a28","s":[]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$9"},"c":"$Qb"}]]
+8:[["children",{"s":"hidden-benefit","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$9"},"c":"$Qa"}]]
+0:{"P":null,"c":["","hidden-benefit","3dd72797-1f31-4a2e-b179-18ca302b4a28",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/andyou-website/_next/static/chunks/25swkrofsi_x5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/andyou-website/_next/static/chunks/31sbu18622s5f.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ko","children":[["$","head",null,{"children":["$","link",null,{"rel":"stylesheet","href":"https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"}]}],["$","body",null,{"children":[["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"empty pt-32","children":[["$","p",null,{"className":"text-4xl","children":"🙈"}],["$","p",null,{"className":"mt-4 font-semibold text-[var(--ink)]","children":"페이지를 찾을 수 없어요"}],["$","$L6",null,{"href":"/","className":"btn btn-pink mt-6 px-8","children":"홈으로"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$L7",null,{}]]}]]}]]}],"p":false,"v":null},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L11",null,{"children":"$L12"}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":"$L15"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$16",[["$","link","0",{"rel":"stylesheet","href":"/andyou-website/_next/static/chunks/25swkrofsi_x5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"wk3SQ6vxTbfeURjdvSDgQ"}
+17:"/andyou-website/_next/static/chunks/0wj93hbuw84x1.js"
+18:I[38286,["$2","$17"],"TopBar"]
+:HL["https://andyoumc.com/backend-api/v1/upload/568280e8-21d2-47ee-9542-ee8415f65067/file","image"]
+9:C
+c:[["$","$L18",null,{"title":"제휴 혜택","back":"/hidden-benefit/"}],["$","img",null,{"src":"https://andyoumc.com/backend-api/v1/upload/568280e8-21d2-47ee-9542-ee8415f65067/file","alt":"","className":"aspect-square w-full object-cover"}],["$","section",null,{"className":"px-4 py-6","children":[["$","span",null,{"className":"cat","children":"포토부스"}],["$","h2",null,{"className":"mt-2 text-[22px] font-bold","children":"언커먼데이"}],["$","p",null,{"className":"mt-1 text-[15px] text-[var(--sub)]","children":"우리만의 포토부스"}],["$","p",null,{"className":"mt-6 text-[15px] leading-relaxed whitespace-pre-line","children":"언커먼데이는 신랑신부와 하객이 함께 즐기는 웨딩 포토부스 브랜드입니다. \n친구, 가족과 사진을 찍고 서로의 사진을 보며 웃는 시간. 결혼식에 와주신 분들에게 함께 즐길거리와 가져갈 사진 한 장을 준비합니다.\n두 사람의 취향에 맞는 포토프레임과 커스텀 디자인으로 우리 결혼식만의 분위기를 담아가세요"}]]}],["$","div",null,{"className":"px-4 pb-28","children":["$","a",null,{"href":"https://andyou.uncommonday.co.kr/","target":"_blank","rel":"noopener","className":"btn btn-pink w-full","children":"오픈채팅으로 혜택 문의"}]}]]
+12:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#ff5f7e"}]]
+19:I[27201,["$2"],"IconMark"]
+f:null
+15:[["$","title","0",{"children":"언커먼데이 · 앤유"}],["$","meta","1",{"name":"description","content":"아직도 친구가 사회보나요? 결혼식 사회는 앤유. 실시간 사회자 매칭, 축가·뮤지컬·연주·댄스까지."}],["$","link","2",{"rel":"manifest","href":"/andyou-website/manifest.webmanifest","crossOrigin":"$undefined"}],["$","meta","3",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","4",{"name":"apple-mobile-web-app-title","content":"앤유"}],["$","meta","5",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","6",{"rel":"icon","href":"/andyou-website/icon.svg"}],["$","link","7",{"rel":"apple-touch-icon","href":"/andyou-website/icon.svg"}],["$","$L19","8",{}]]

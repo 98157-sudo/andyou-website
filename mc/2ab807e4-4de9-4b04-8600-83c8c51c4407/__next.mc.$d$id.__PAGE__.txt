@@ -1,0 +1,43 @@
+1:"$Sreact.fragment"
+2:"/andyou-website/_next/static/chunks/31sbu18622s5f.js"
+3:I[49830,["$2"],"default"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:"/andyou-website/_next/static/chunks/1ai8rm4nqps1y.js"
+7:I[22016,["$2","$6"],""]
+8:I[32563,["$2"],"default"]
+11:I[38286,["$2","$6"],"TopBar"]
+12:I[28621,["$2","$6"],"default"]
+13:I[38286,["$2","$6"],"Tags"]
+14:I[38286,["$2","$6"],"Price"]
+15:I[76973,["$2","$6"],"default"]
+1b:"ViewportBoundary"
+1c:I[97367,["$2"],"$1b"]
+1d:"MetadataBoundary"
+1e:I[97367,["$2"],"$1d"]
+1f:"$Sreact.suspense"
+20:I[27201,["$2"],"IconMark"]
+:HL["/andyou-website/_next/static/chunks/25swkrofsi_x5.css","style"]
+:HL["https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css","style"]
+a:X
+d:X
+d:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L11",null,{"title":"조민근","back":"/mc/"}],["$","$L12",null,{"slides":[{"src":"https://andyoumc.com/backend-api/v1/upload/e252d252-f20f-4753-b799-f02ca09d75c4/thumbnail","alt":"조민근 사진 1"}],"counter":true}],["$","section",null,{"className":"px-4 pt-5 pb-6","children":[["$","h2",null,{"className":"text-[22px] font-bold","children":["조민근",["$","span",null,{"className":"ml-1 text-base font-normal text-[var(--sub)]","children":["(",1,")"]}]]}],["$","p",null,{"className":"mt-1 text-[15px] whitespace-pre-line text-neutral-700","children":"센스 있고 자연스러운 분위기로 이끌어 가는 신뢰있는 사회자"}],["$","$L13",null,{"names":["남성","차분한 톤","센스","따뜻한 톤","클래식","밝게","위트","차분","깔끔"],"max":10}],["$","div",null,{"className":"text-lg","children":["$","$L14",null,{"original":330000,"discount":300000}]}]]}],["$","a",null,{"href":"https://search.naver.com/search.naver?query=%EC%95%A4%EC%9C%A0%20%EC%A1%B0%EB%AF%BC%EA%B7%BC","target":"_blank","rel":"noopener","className":"mx-4 flex items-center justify-between rounded-xl border border-[var(--line)] px-4 py-3 text-sm","children":[["$","span",null,{"children":[["$","b",null,{"className":"text-[#03c75a]","children":"N"}]," 블로그 후기 보기"]}],["$","svg",null,{"viewBox":"0 0 24 24","aria-hidden":"true","className":"i","width":16,"height":16,"style":{"width":16,"height":16},"children":["$","path",null,{"d":"M7 17L17 7M8 7h9v9"}]}]]}],null,["$","div",null,{"className":"mt-6 h-2 bg-neutral-100"}],["$","section",null,{"className":"px-4 py-6","children":[["$","h3",null,{"className":"mb-3 text-[17px] font-semibold","children":"상품 기본 정보"}],["$","p",null,{"className":"rounded-xl bg-neutral-50 p-4 text-sm text-[var(--sub)]","children":"구성·진행 시간·서비스 지역 등 자세한 내용은 상담으로 안내해 드려요."}],false]}],["$","div",null,{"className":"h-2 bg-neutral-100"}],["$","section",null,{"className":"px-4 py-6","children":[["$","h3",null,{"className":"mb-1 text-[17px] font-semibold","children":["고객후기 ",["$","span",null,{"className":"text-[var(--pink)]","children":1}]]}],["$","ul",null,{"className":"divide-y divide-[var(--line2)]","children":[["$","li","dfaa07be-36b7-42cc-83e7-4a6c8ff33ef1",{"className":"py-5","children":[["$","div",null,{"className":"flex items-center justify-between text-sm","children":[["$","b",null,{"children":"이*후 ♡ 오*근"}],["$","span",null,{"className":"text-xs text-[var(--mute)]","children":"2026.12.04"}]]}],["$","div",null,{"className":"noscroll mt-3 flex gap-2 overflow-x-auto","children":[["$","img","11548415-e048-4deb-8ee4-28ad433ce3b8",{"src":"https://andyoumc.com/backend-api/v1/upload/11548415-e048-4deb-8ee4-28ad433ce3b8/thumbnail","alt":"","loading":"lazy","className":"h-24 w-24 flex-none rounded-lg object-cover"}],["$","img","07ea2dcb-464c-4d18-98da-768c651a7579",{"src":"https://andyoumc.com/backend-api/v1/upload/07ea2dcb-464c-4d18-98da-768c651a7579/thumbnail","alt":"","loading":"lazy","className":"h-24 w-24 flex-none rounded-lg object-cover"}]]}],["$","$L15",null,{"text":"사전 연락 주실때도 순서 짚어주시면서 조율해주시고 예식 당일에 돌발상황도 편안한 멘트로 잘 넘겨주셨습니다 너무 감사해요~"}],["$","div",null,{"className":"mt-3 rounded-xl bg-neutral-50 p-3.5 text-sm","children":[["$","b",null,{"className":"text-[13px]","children":["↳ ","조민근"," 사회자"]}],["$","$L15",null,{"text":"신랑신부님~~ 사회자입니다 ^^\n\n당일에 정말 많은 분들이 축하해주시고 결혼식 분위기도 너무 좋아서 저도 감사한 시간이었습니다. \n\n결혼 다시 한 번 진심으로 축하드리고 행복한 에너지가 넘쳐나는 두 분 결혼식에 함께할 수 있어 영광이었습니다 ^^\n\n식 준비하시느라 정말 고생 많으셨고 두분 앞 날에 행복한 일만 가득하시기 바랍니다 감사합니다🎉🎉","lines":3}]]}]]}]]}]]}],"$L16","$L17"],["$L18"],"$L19"]}],"p":"$@1a","v":null,"s":"$a"}}]]
+e:[["children",{"s":{"n":"id","t":"d","k":"2ab807e4-4de9-4b04-8600-83c8c51c4407","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@f","v":"$d","s":"$a"},"c":"$Q10"}]]
+b:[["children",{"s":"mc","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@c","v":"$d","s":"$a"},"c":"$Qe"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/andyou-website/_next/static/chunks/25swkrofsi_x5.css","precedence":"next"}],["$","script","script-0",{"src":"/andyou-website/_next/static/chunks/31sbu18622s5f.js","async":true}]],["$","html",null,{"lang":"ko","children":[["$","head",null,{"children":["$","link",null,{"rel":"stylesheet","href":"https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"}]}],["$","body",null,{"children":[["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","div",null,{"className":"empty pt-32","children":[["$","p",null,{"className":"text-4xl","children":"🙈"}],["$","p",null,{"className":"mt-4 font-semibold text-[var(--ink)]","children":"페이지를 찾을 수 없어요"}],["$","$L7",null,{"href":"/","className":"btn btn-pink mt-6 px-8","children":"홈으로"}]]}],[]]}]}],["$","$L8",null,{}]]}]]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#ff5f7e"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"조민근 사회자 · 앤유"}],["$","meta","1",{"name":"description","content":"아직도 친구가 사회보나요? 결혼식 사회는 앤유. 실시간 사회자 매칭, 축가·뮤지컬·연주·댄스까지."}],["$","link","2",{"rel":"manifest","href":"/andyou-website/manifest.webmanifest"}],["$","meta","3",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","4",{"name":"apple-mobile-web-app-title","content":"앤유"}],["$","meta","5",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","6",{"rel":"icon","href":"/andyou-website/icon.svg"}],["$","link","7",{"rel":"apple-touch-icon","href":"/andyou-website/icon.svg"}],["$","$L20","8",{}]]}]}],null]}],null]}],"p":"$@21","v":null,"s":"$a"}},"u":"$@22","b":"wk3SQ6vxTbfeURjdvSDgQ"}
+23:I[38286,["$2","$6"],"Heart"]
+24:I[97367,["$2"],"OutletBoundary"]
+16:["$","p",null,{"className":"px-4 pb-28 text-xs text-[var(--mute)]","children":["궁금한 점은 ",["$","a",null,{"href":"https://pf.kakao.com/_fNJlxj","target":"_blank","rel":"noopener","className":"underline","children":"카톡 상담"}]," 또는 ","1555-2431","로 문의해 주세요."]}]
+17:["$","div",null,{"className":"absolute inset-x-0 bottom-0 z-30 flex items-center gap-2 border-t border-[var(--line)] bg-white px-4 pt-2.5 pb-[calc(10px+env(safe-area-inset-bottom))]","children":[["$","div",null,{"className":"grid h-12 w-12 place-items-center rounded-[10px] border border-[var(--line)]","children":["$","$L23",null,{"id":"2ab807e4-4de9-4b04-8600-83c8c51c4407","name":"조민근"}]}],["$","$L7",null,{"href":"/booking/2ab807e4-4de9-4b04-8600-83c8c51c4407/","className":"btn btn-pink flex-1","children":"바로 예약하기"}]]}]
+18:["$","script","script-0",{"src":"/andyou-website/_next/static/chunks/1ai8rm4nqps1y.js","async":true}]
+19:["$","$L24",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]
+a:300
+25:null
+22:true
+a:C
+f:"$undefined"
+c:"$undefined"
+9:"$undefined"
+21:"$undefined"
+1a:"$undefined"

@@ -1,0 +1,35 @@
+1:"$Sreact.fragment"
+2:"/andyou-website/_next/static/chunks/31sbu18622s5f.js"
+3:I[49830,["$2"],"default"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:I[22016,["$2"],""]
+7:I[32563,["$2"],"default"]
+10:"/andyou-website/_next/static/chunks/03j26-y6x6a1g.js"
+11:I[72503,["$2","$10"],"default"]
+14:"ViewportBoundary"
+15:I[97367,["$2"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$2"],"$16"]
+18:"$Sreact.suspense"
+19:I[27201,["$2"],"IconMark"]
+:HL["/andyou-website/_next/static/chunks/25swkrofsi_x5.css","style"]
+:HL["https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css","style"]
+9:X
+c:X
+c:C
+f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L11",null,{"p":{"id":"aebef5df-e586-4810-bf78-5a4e315d88a0","type":"MC","name":"김동건","description":"깔끔한 진행과 센스 있는 멘트로 예식의 흐름을 완성하는 사회자","originalPrice":350000,"discountPrice":null,"themayPrice":200000,"thumbnail":"50c0d1c7-2567-4632-a0eb-bc3d84f05d5c","images":["264310fc-aa3b-4611-96c2-27c721f74759","82bec371-2dc9-4a12-b366-9dbc095bbf4d","f383f9d0-2d94-4e14-81f0-402af11310c7","c3bcf2f2-cc27-4d63-a37c-f639b98c4f83","d8522ff3-1aab-46d5-88b6-74e97c9e9660"],"youtubeUrl":"https://www.youtube.com/watch?v=1IiH7SYJxMg","playlistUrl":"https://www.youtube.com/playlist?list=PLVp9Zy8VPENlgafD2LEXdD9Ar0_lWTa-d","info":{"composition":"사회자 1인 + 앤유패키지 상품제공(혼인서약, 덕담등 + 축가 MR(키조절가능) + 300여곡 BGM + 간단한 음원편집)","duration":"리허설 20분 + (기본)본식 30분 내외","preMeeting":"본식 전 유선 미팅 + 당일 식전 리허설 및 대면미팅","rehearsal":"본식 당일 식전 현장 리허설 및 음향 체크 기본 포함","optionAddition":"축가가능 사회자 + 12만원 / 2부진행 + 15만원","serviceArea":"전국 가능 (교통비 별도)"},"options":[{"id":"856c08db-bd25-418e-b482-4eb82357473f","name":"축가","originalPrice":150000,"discountPrice":120000},{"id":"3fc7903d-852b-42e1-97d4-3d550ff30899","name":"세미뮤지컬 2인 2곡","originalPrice":350000,"discountPrice":null},{"id":"954271c5-0649-47d6-bd04-1714bafd4187","name":"세미뮤지컬 2인 3곡","originalPrice":550000,"discountPrice":500000},{"id":"e67a574d-0d5e-4c3a-975d-490dc6cd1b1b","name":"세미뮤지컬 2인 3곡","originalPrice":650000,"discountPrice":600000},{"id":"5c403359-19b8-4338-8794-1bc0c4c9ac5b","name":"뮤지컬 웨딩 2인 5곡","originalPrice":800000,"discountPrice":650000},{"id":"efb470f7-d846-4ea9-8db1-d1a06c3a1903","name":"뮤지컬 웨딩 4인 5곡","originalPrice":1400000,"discountPrice":1300000}],"keywords":[{"id":"26f495e0-931d-41bd-b5da-9192e00517bd","name":"센스","groupId":"b0a0c205-fdce-4fe3-ad85-76e30bf0099f"},{"id":"fd12ea96-ae9e-46b4-8b51-189196db91d1","name":"차분한 톤","groupId":"dcf81cbe-8166-46bd-b818-724956ea16f4"},{"id":"56146c4d-5787-4d9e-a977-024115623dc1","name":"축가가능","groupId":"5c15d939-81b8-4fd7-a444-0d625c681d99"},{"id":"8c0b7b8c-356f-4f27-86a9-5f60c6416cef","name":"남성","groupId":"0bf77c7c-2aea-4196-aba3-5f688f50a452"},{"id":"0d533cd0-cdb7-4747-9bf5-3c1ae879c6f3","name":"클래식","groupId":"b0a0c205-fdce-4fe3-ad85-76e30bf0099f"},{"id":"5862572f-c557-4b54-9ce0-597c799ee2bb","name":"따뜻한 톤","groupId":"dcf81cbe-8166-46bd-b818-724956ea16f4"},{"id":"75fd818f-fd3e-4e1f-a508-a21abb501053","name":"맑은 톤","groupId":"dcf81cbe-8166-46bd-b818-724956ea16f4"},{"id":"3c78c230-4a98-4871-8a13-208c3fc6ddd2","name":"밝게","groupId":"b0a0c205-fdce-4fe3-ad85-76e30bf0099f"},{"id":"0c633d50-7a5f-4b5c-be05-5133a373178c","name":"위트","groupId":"b0a0c205-fdce-4fe3-ad85-76e30bf0099f"},{"id":"0cda0185-f6ee-4dcc-90c2-8871c4203125","name":"차분","groupId":"b0a0c205-fdce-4fe3-ad85-76e30bf0099f"},{"id":"8fa7ecaa-92b0-43d9-ac35-6a613835838d","name":"깔끔","groupId":"b0a0c205-fdce-4fe3-ad85-76e30bf0099f"}],"reviewCount":8,"popularRank":1,"hasDetail":true,"createdAt":"2026-10-07T11:17:20.882Z"}}],[["$","script","script-0",{"src":"/andyou-website/_next/static/chunks/03j26-y6x6a1g.js","async":true}]],"$L12"]}],"p":"$@13","v":null,"s":"$9"}}]]
+d:[["children",{"s":{"n":"id","t":"d","k":"aebef5df-e586-4810-bf78-5a4e315d88a0","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@e","v":"$c","s":"$9"},"c":"$Qf"}]]
+a:[["children",{"s":"booking","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@b","v":"$c","s":"$9"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/andyou-website/_next/static/chunks/25swkrofsi_x5.css","precedence":"next"}],["$","script","script-0",{"src":"/andyou-website/_next/static/chunks/31sbu18622s5f.js","async":true}]],["$","html",null,{"lang":"ko","children":[["$","head",null,{"children":["$","link",null,{"rel":"stylesheet","href":"https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"}]}],["$","body",null,{"children":[["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","div",null,{"className":"empty pt-32","children":[["$","p",null,{"className":"text-4xl","children":"🙈"}],["$","p",null,{"className":"mt-4 font-semibold text-[var(--ink)]","children":"페이지를 찾을 수 없어요"}],["$","$L6",null,{"href":"/","className":"btn btn-pink mt-6 px-8","children":"홈으로"}]]}],[]]}]}],["$","$L7",null,{}]]}]]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#ff5f7e"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$18",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"예약하기 · 앤유"}],["$","meta","1",{"name":"description","content":"아직도 친구가 사회보나요? 결혼식 사회는 앤유. 실시간 사회자 매칭, 축가·뮤지컬·연주·댄스까지."}],["$","link","2",{"rel":"manifest","href":"/andyou-website/manifest.webmanifest"}],["$","meta","3",{"name":"robots","content":"noindex"}],["$","meta","4",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","5",{"name":"apple-mobile-web-app-title","content":"앤유"}],["$","meta","6",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","7",{"rel":"icon","href":"/andyou-website/icon.svg"}],["$","link","8",{"rel":"apple-touch-icon","href":"/andyou-website/icon.svg"}],["$","$L19","9",{}]]}]}],null]}],null]}],"p":"$@1a","v":null,"s":"$9"}},"u":"$@1b","b":"wk3SQ6vxTbfeURjdvSDgQ"}
+1c:I[97367,["$2"],"OutletBoundary"]
+12:["$","$L1c",null,{"children":["$","$18",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]
+9:300
+1d:null
+1b:true
+9:C
+e:"$undefined"
+b:"$undefined"
+8:"$undefined"
+1a:"$undefined"
+13:"$undefined"

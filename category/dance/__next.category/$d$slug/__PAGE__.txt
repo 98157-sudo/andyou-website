@@ -1,0 +1,37 @@
+1:"$Sreact.fragment"
+2:"/andyou-website/_next/static/chunks/31sbu18622s5f.js"
+3:I[49830,["$2"],"default"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:I[22016,["$2"],""]
+7:I[32563,["$2"],"default"]
+10:"/andyou-website/_next/static/chunks/0v9wl04yviktn.js"
+11:"/andyou-website/_next/static/chunks/1vbfnb6fggqh2.js"
+12:I[38286,["$2","$10","$11"],"TopBar"]
+13:I[57002,["$2","$10","$11"],"default"]
+16:"ViewportBoundary"
+17:I[97367,["$2"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$2"],"$18"]
+1a:"$Sreact.suspense"
+1b:I[27201,["$2"],"IconMark"]
+:HL["/andyou-website/_next/static/chunks/25swkrofsi_x5.css","style"]
+:HL["https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css","style"]
+9:X
+c:X
+c:C
+f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L12",null,{"title":"댄스"}],["$","p",null,{"className":"px-4 pt-4 text-sm text-[var(--sub)]","children":"축하의 순간을 더 특별하게"}],["$","$L13",null,{"products":[{"id":"28fe667a-739c-4b92-96bb-a20f4abc4b27","type":"DANCE","name":"2인 댄스","description":"신랑신부님 몰래 깜짝 서프라이즈로 잊지못할 추억을 만들어 보세요","originalPrice":350000,"discountPrice":null,"themayPrice":null,"thumbnail":"6c0a561a-e6ee-4ad7-b1d7-dd5c1853268a","images":[],"youtubeUrl":null,"playlistUrl":null,"info":{"composition":null,"duration":null,"preMeeting":null,"rehearsal":null,"optionAddition":null,"serviceArea":null},"options":[],"keywords":[{"id":"35f3e369-66bb-4048-bd64-51099dbee6d4","name":"남자","groupId":"97056c14-74d9-4b54-9cd6-d2ac8868a519"},{"id":"6aeb1232-96b7-40ff-b7b7-e8eb04a5fe35","name":"1곡완곡","groupId":"b1698808-03f5-463e-b57f-f6aba5c0331c"},{"id":"922a025c-de48-4c94-abbc-1c0ecd95332c","name":"서프라이즈","groupId":"48b38125-6185-439d-a165-6804b767080f"},{"id":"f9ba1988-c3d5-460b-9c78-9d686d7c203d","name":"여자","groupId":"97056c14-74d9-4b54-9cd6-d2ac8868a519"},{"id":"d4637f67-297a-4c5b-adac-d600c5afe95d","name":"1절씩믹스","groupId":"b1698808-03f5-463e-b57f-f6aba5c0331c"}],"reviewCount":0,"popularRank":null,"hasDetail":false,"createdAt":"2026-09-08T12:50:58.432Z"},{"id":"ad143165-8f28-40a3-bca8-7c12ed8fa199","type":"DANCE","name":"2인 댄스(신랑신부 함께)","description":"신랑신부님과 전문댄서들이 함께 멋진 추억을 만들 수 있는 무대","originalPrice":350000,"discountPrice":null,"themayPrice":null,"thumbnail":"78e6dff1-2a13-4f8e-ad28-9ab03d801423","images":[],"youtubeUrl":null,"playlistUrl":null,"info":{"composition":null,"duration":null,"preMeeting":null,"rehearsal":null,"optionAddition":null,"serviceArea":null},"options":[],"keywords":[{"id":"35f3e369-66bb-4048-bd64-51099dbee6d4","name":"남자","groupId":"97056c14-74d9-4b54-9cd6-d2ac8868a519"},{"id":"6aeb1232-96b7-40ff-b7b7-e8eb04a5fe35","name":"1곡완곡","groupId":"b1698808-03f5-463e-b57f-f6aba5c0331c"},{"id":"d4637f67-297a-4c5b-adac-d600c5afe95d","name":"1절씩믹스","groupId":"b1698808-03f5-463e-b57f-f6aba5c0331c"},{"id":"f9ba1988-c3d5-460b-9c78-9d686d7c203d","name":"여자","groupId":"97056c14-74d9-4b54-9cd6-d2ac8868a519"},{"id":"a9c8a4ff-636a-4576-8f4f-ba5f9c9eb875","name":"함께","groupId":"48b38125-6185-439d-a165-6804b767080f"}],"reviewCount":0,"popularRank":null,"hasDetail":false,"createdAt":"2026-09-08T12:38:39.478Z"}],"groups":[{"id":"97056c14-74d9-4b54-9cd6-d2ac8868a519","name":"성별","type":"DANCE","children":[{"id":"35f3e369-66bb-4048-bd64-51099dbee6d4","name":"남자"},{"id":"f9ba1988-c3d5-460b-9c78-9d686d7c203d","name":"여자"}]},{"id":"b1698808-03f5-463e-b57f-f6aba5c0331c","name":"곡선택","type":"DANCE","children":[{"id":"6aeb1232-96b7-40ff-b7b7-e8eb04a5fe35","name":"1곡완곡"},{"id":"d4637f67-297a-4c5b-adac-d600c5afe95d","name":"1절씩믹스"}]},{"id":"48b38125-6185-439d-a165-6804b767080f","name":"형태","type":"DANCE","children":[{"id":"922a025c-de48-4c94-abbc-1c0ecd95332c","name":"서프라이즈"},{"id":"a9c8a4ff-636a-4576-8f4f-ba5f9c9eb875","name":"함께"}]}],"unit":"개 상품","layout":"row"}]],[["$","script","script-0",{"src":"/andyou-website/_next/static/chunks/0v9wl04yviktn.js","async":true}],["$","script","script-1",{"src":"/andyou-website/_next/static/chunks/1vbfnb6fggqh2.js","async":true}]],"$L14"]}],"p":"$@15","v":null,"s":"$9"}}]]
+d:[["children",{"s":{"n":"slug","t":"d","k":"dance","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@e","v":"$c","s":"$9"},"c":"$Qf"}]]
+a:[["children",{"s":"category","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@b","v":"$c","s":"$9"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/andyou-website/_next/static/chunks/25swkrofsi_x5.css","precedence":"next"}],["$","script","script-0",{"src":"/andyou-website/_next/static/chunks/31sbu18622s5f.js","async":true}]],["$","html",null,{"lang":"ko","children":[["$","head",null,{"children":["$","link",null,{"rel":"stylesheet","href":"https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"}]}],["$","body",null,{"children":[["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","div",null,{"className":"empty pt-32","children":[["$","p",null,{"className":"text-4xl","children":"🙈"}],["$","p",null,{"className":"mt-4 font-semibold text-[var(--ink)]","children":"페이지를 찾을 수 없어요"}],["$","$L6",null,{"href":"/","className":"btn btn-pink mt-6 px-8","children":"홈으로"}]]}],[]]}]}],["$","$L7",null,{}]]}]]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#ff5f7e"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"댄스 · 앤유"}],["$","meta","1",{"name":"description","content":"아직도 친구가 사회보나요? 결혼식 사회는 앤유. 실시간 사회자 매칭, 축가·뮤지컬·연주·댄스까지."}],["$","link","2",{"rel":"manifest","href":"/andyou-website/manifest.webmanifest"}],["$","meta","3",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","4",{"name":"apple-mobile-web-app-title","content":"앤유"}],["$","meta","5",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","6",{"rel":"icon","href":"/andyou-website/icon.svg"}],["$","link","7",{"rel":"apple-touch-icon","href":"/andyou-website/icon.svg"}],["$","$L1b","8",{}]]}]}],null]}],null]}],"p":"$@1c","v":null,"s":"$9"}},"u":"$@1d","b":"wk3SQ6vxTbfeURjdvSDgQ"}
+1e:I[97367,["$2"],"OutletBoundary"]
+14:["$","$L1e",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
+9:300
+1f:null
+1d:true
+9:C
+e:"$undefined"
+b:"$undefined"
+8:"$undefined"
+1c:"$undefined"
+15:"$undefined"

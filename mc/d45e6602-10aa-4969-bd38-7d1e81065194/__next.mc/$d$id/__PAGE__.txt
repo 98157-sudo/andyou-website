@@ -1,0 +1,45 @@
+1:"$Sreact.fragment"
+2:"/andyou-website/_next/static/chunks/31sbu18622s5f.js"
+3:I[49830,["$2"],"default"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:"/andyou-website/_next/static/chunks/1ai8rm4nqps1y.js"
+7:I[22016,["$2","$6"],""]
+8:I[32563,["$2"],"default"]
+11:I[38286,["$2","$6"],"TopBar"]
+12:I[28621,["$2","$6"],"default"]
+13:I[38286,["$2","$6"],"Tags"]
+14:I[38286,["$2","$6"],"Price"]
+1c:"ViewportBoundary"
+1d:I[97367,["$2"],"$1c"]
+1e:"MetadataBoundary"
+1f:I[97367,["$2"],"$1e"]
+20:"$Sreact.suspense"
+21:I[27201,["$2"],"IconMark"]
+:HL["/andyou-website/_next/static/chunks/25swkrofsi_x5.css","style"]
+:HL["https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css","style"]
+a:X
+d:X
+d:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L11",null,{"title":"박지석","back":"/mc/"}],["$","$L12",null,{"slides":[{"src":"https://andyoumc.com/backend-api/v1/upload/7de0e147-6605-491b-9c51-fcfcd46c043c/thumbnail","alt":"박지석 사진 1"}],"counter":true}],["$","section",null,{"className":"px-4 pt-5 pb-6","children":[["$","h2",null,{"className":"text-[22px] font-bold","children":["박지석",["$","span",null,{"className":"ml-1 text-base font-normal text-[var(--sub)]","children":["(",1,")"]}]]}],["$","p",null,{"className":"mt-1 text-[15px] whitespace-pre-line text-neutral-700","children":"깔끔한 보이스에 미소를 짓게만드는 진행으로 인기많은 사회자"}],["$","$L13",null,{"names":["차분한 톤","남성","따뜻한 톤","클래식","위트","차분"],"max":10}],["$","div",null,{"className":"text-lg","children":["$","$L14",null,{"original":330000,"discount":290000}]}]]}],["$","a",null,{"href":"https://search.naver.com/search.naver?query=%EC%95%A4%EC%9C%A0%20%EB%B0%95%EC%A7%80%EC%84%9D","target":"_blank","rel":"noopener","className":"mx-4 flex items-center justify-between rounded-xl border border-[var(--line)] px-4 py-3 text-sm","children":[["$","span",null,{"children":[["$","b",null,{"className":"text-[#03c75a]","children":"N"}]," 블로그 후기 보기"]}],["$","svg",null,{"viewBox":"0 0 24 24","aria-hidden":"true","className":"i","width":16,"height":16,"style":{"width":16,"height":16},"children":["$","path",null,{"d":"M7 17L17 7M8 7h9v9"}]}]]}],null,["$","div",null,{"className":"mt-6 h-2 bg-neutral-100"}],["$","section",null,{"className":"px-4 py-6","children":[["$","h3",null,{"className":"mb-3 text-[17px] font-semibold","children":"상품 기본 정보"}],["$","p",null,{"className":"rounded-xl bg-neutral-50 p-4 text-sm text-[var(--sub)]","children":"구성·진행 시간·서비스 지역 등 자세한 내용은 상담으로 안내해 드려요."}],false]}],["$","div",null,{"className":"h-2 bg-neutral-100"}],["$","section",null,{"className":"px-4 py-6","children":[["$","h3",null,{"className":"mb-1 text-[17px] font-semibold","children":["고객후기 ",["$","span",null,{"className":"text-[var(--pink)]","children":1}]]}],["$","ul",null,{"className":"divide-y divide-[var(--line2)]","children":[["$","li","4e82c0d6-cc06-4a0c-a040-9b92f1b6144a",{"className":"py-5","children":[["$","div",null,{"className":"flex items-center justify-between text-sm","children":[["$","b",null,{"children":"황*선 ♡ 박*인"}],["$","span",null,{"className":"text-xs text-[var(--mute)]","children":"2026.11.20"}]]}],["$","div",null,{"className":"noscroll mt-3 flex gap-2 overflow-x-auto","children":[["$","img","a32e9f3b-e38b-46d9-8233-e04b9d75d139",{"src":"https://andyoumc.com/backend-api/v1/upload/a32e9f3b-e38b-46d9-8233-e04b9d75d139/thumbnail","alt":"","loading":"lazy","className":"h-24 w-24 flex-none rounded-lg object-cover"}],["$","img","0b0328e4-68b8-41d8-8818-5d42209d8545",{"src":"https://andyoumc.com/backend-api/v1/upload/0b0328e4-68b8-41d8-8818-5d42209d8545/thumbnail","alt":"","loading":"lazy","className":"h-24 w-24 flex-none rounded-lg object-cover"}],["$","img","2ad0b06f-13c2-44db-a31f-bd1c8c747f51",{"src":"https://andyoumc.com/backend-api/v1/upload/2ad0b06f-13c2-44db-a31f-bd1c8c747f51/thumbnail","alt":"","loading":"lazy","className":"h-24 w-24 flex-none rounded-lg object-cover"}],["$","img","59da7b60-f29a-4fee-8606-8201b0318128",{"src":"https://andyoumc.com/backend-api/v1/upload/59da7b60-f29a-4fee-8606-8201b0318128/thumbnail","alt":"","loading":"lazy","className":"h-24 w-24 flex-none rounded-lg object-cover"}]]}],"$L15","$L16"]}]]}]]}],"$L17","$L18"],["$L19"],"$L1a"]}],"p":"$@1b","v":null,"s":"$a"}}]]
+e:[["children",{"s":{"n":"id","t":"d","k":"d45e6602-10aa-4969-bd38-7d1e81065194","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@f","v":"$d","s":"$a"},"c":"$Q10"}]]
+b:[["children",{"s":"mc","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@c","v":"$d","s":"$a"},"c":"$Qe"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/andyou-website/_next/static/chunks/25swkrofsi_x5.css","precedence":"next"}],["$","script","script-0",{"src":"/andyou-website/_next/static/chunks/31sbu18622s5f.js","async":true}]],["$","html",null,{"lang":"ko","children":[["$","head",null,{"children":["$","link",null,{"rel":"stylesheet","href":"https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"}]}],["$","body",null,{"children":[["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","div",null,{"className":"empty pt-32","children":[["$","p",null,{"className":"text-4xl","children":"🙈"}],["$","p",null,{"className":"mt-4 font-semibold text-[var(--ink)]","children":"페이지를 찾을 수 없어요"}],["$","$L7",null,{"href":"/","className":"btn btn-pink mt-6 px-8","children":"홈으로"}]]}],[]]}]}],["$","$L8",null,{}]]}]]}]]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#ff5f7e"}]]}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$20",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"박지석 사회자 · 앤유"}],["$","meta","1",{"name":"description","content":"아직도 친구가 사회보나요? 결혼식 사회는 앤유. 실시간 사회자 매칭, 축가·뮤지컬·연주·댄스까지."}],["$","link","2",{"rel":"manifest","href":"/andyou-website/manifest.webmanifest"}],["$","meta","3",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","4",{"name":"apple-mobile-web-app-title","content":"앤유"}],["$","meta","5",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","6",{"rel":"icon","href":"/andyou-website/icon.svg"}],["$","link","7",{"rel":"apple-touch-icon","href":"/andyou-website/icon.svg"}],["$","$L21","8",{}]]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$a"}},"u":"$@23","b":"wk3SQ6vxTbfeURjdvSDgQ"}
+24:I[76973,["$2","$6"],"default"]
+25:I[38286,["$2","$6"],"Heart"]
+26:I[97367,["$2"],"OutletBoundary"]
+15:["$","$L24",null,{"text":"본식 준비하면서 가장 신경 썼던 부분 중 하나가 사회자였는데, 박지석 사회자님은 결과적으로 정말 대만족이었습니다!♥️\n\n안정적인 톤과 깔끔한 진행으로 식이 잘 마무리 되었어요!\n목소리 톤이 차분하고 딕션이 정확해서 어르신들부터 친구들까지 모두가 집중하기 좋았어요. 과하지 않으면서도 지루할 틈 없는 센스 있는 멘트 덕분에 예식 내내 분위기가 정말 화기애애했습니다.\n\n사회자님과의 사전 소통과 꼼꼼한 준비 덕분에 예식 전에 식순이나 저희가 원하는 분위기(차분함/유쾌함 비율 등)를 세심하게 체크해 주셔서 당일에는 온전히 믿고 맡길 수 있었어요.\n\n사회자님의 유연한 상황 대처로 본식 당일 어수선할 수 있는 타이밍이나 작은 변수에도 당황하지 않고 자연스럽게 흐름을 이어주셔서 저희도 긴장을 풀고 예식을 즐길 수 있었습니다.\n\n예식 끝나고 양가 부모님과 하객분들께도 \"사회자분 목소리도 너무 좋고 진행 정말 잘하신다\"는 칭찬을 정말 많이 들었네요 🥰\n전문 사회자 고민 중이시라면 망설임 없이 추천해 드리고 싶습니다! 👏👏"}]
+16:["$","div",null,{"className":"mt-3 rounded-xl bg-neutral-50 p-3.5 text-sm","children":[["$","b",null,{"className":"text-[13px]","children":["↳ ","박지석"," 사회자"]}],["$","$L24",null,{"text":"소중한 후기 정말 감사합니다!\n\n사전 소통부터 두 분이 원하시는 예식 분위기에 맞춰 꼼꼼히 이야기 나눌 수 있어 저도 더 즐겁게 준비할 수 있었습니다.🤗 \n\n본식 당일에도 두 분께서 편하게 웃으며 예식을 즐기실 수 있도록 흐름을 맞추는 데 신경 썼는데, 양가 부모님과 하객분들까지 좋게 봐주셨다니 큰 보람을 느낍니다.🥹\n\n두 분의 새로운 출발에 늘 따뜻하고 행복한 일만 가득하시길 진심으로 응원하겠습니다.👍🏻\n\n감사합니다!🙇🏻‍♂️🙇🏻‍♂️🙇🏻‍♂️","lines":3}]]}]
+17:["$","p",null,{"className":"px-4 pb-28 text-xs text-[var(--mute)]","children":["궁금한 점은 ",["$","a",null,{"href":"https://pf.kakao.com/_fNJlxj","target":"_blank","rel":"noopener","className":"underline","children":"카톡 상담"}]," 또는 ","1555-2431","로 문의해 주세요."]}]
+18:["$","div",null,{"className":"absolute inset-x-0 bottom-0 z-30 flex items-center gap-2 border-t border-[var(--line)] bg-white px-4 pt-2.5 pb-[calc(10px+env(safe-area-inset-bottom))]","children":[["$","div",null,{"className":"grid h-12 w-12 place-items-center rounded-[10px] border border-[var(--line)]","children":["$","$L25",null,{"id":"d45e6602-10aa-4969-bd38-7d1e81065194","name":"박지석"}]}],["$","$L7",null,{"href":"/booking/d45e6602-10aa-4969-bd38-7d1e81065194/","className":"btn btn-pink flex-1","children":"바로 예약하기"}]]}]
+19:["$","script","script-0",{"src":"/andyou-website/_next/static/chunks/1ai8rm4nqps1y.js","async":true}]
+1a:["$","$L26",null,{"children":["$","$20",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+a:300
+27:null
+23:true
+a:C
+f:"$undefined"
+c:"$undefined"
+9:"$undefined"
+22:"$undefined"
+1b:"$undefined"

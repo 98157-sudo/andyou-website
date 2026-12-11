@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fbooking\u002F[id]","\u002Fcategory\u002F[slug]","\u002Fcategory\u002F[slug]\u002F[id]","\u002Fhidden-benefit\u002F[id]","\u002Fmc\u002F[id]","\u002Fnews\u002F[id]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()

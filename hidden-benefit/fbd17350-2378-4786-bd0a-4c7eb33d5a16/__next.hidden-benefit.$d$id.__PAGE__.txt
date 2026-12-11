@@ -1,0 +1,35 @@
+1:"$Sreact.fragment"
+2:"/andyou-website/_next/static/chunks/31sbu18622s5f.js"
+3:I[49830,["$2"],"default"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:I[22016,["$2"],""]
+7:I[32563,["$2"],"default"]
+10:"/andyou-website/_next/static/chunks/0wj93hbuw84x1.js"
+11:I[38286,["$2","$10"],"TopBar"]
+12:I[97367,["$2"],"OutletBoundary"]
+13:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[97367,["$2"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$2"],"$18"]
+1a:I[27201,["$2"],"IconMark"]
+:HL["/andyou-website/_next/static/chunks/25swkrofsi_x5.css","style"]
+:HL["https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css","style"]
+:HL["https://andyoumc.com/backend-api/v1/upload/3513f299-9c6f-499a-afd7-b0d154268609/file","image"]
+9:X
+c:X
+c:C
+f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$L11",null,{"title":"제휴 혜택","back":"/hidden-benefit/"}],["$","img",null,{"src":"https://andyoumc.com/backend-api/v1/upload/3513f299-9c6f-499a-afd7-b0d154268609/file","alt":"","className":"aspect-square w-full object-cover"}],["$","section",null,{"className":"px-4 py-6","children":[["$","span",null,{"className":"cat","children":"스냅"}],["$","h2",null,{"className":"mt-2 text-[22px] font-bold","children":"쓰리나인 스냅"}],["$","p",null,{"className":"mt-1 text-[15px] text-[var(--sub)]","children":"아름다움을 기록하다"}],["$","p",null,{"className":"mt-6 text-[15px] leading-relaxed whitespace-pre-line","children":"“가장 행복한 날의 기록”\n오늘을, 오래도록.\n\n- A Record of Your Happiest Day -"}]]}],["$","div",null,{"className":"px-4 pb-28","children":["$","a",null,{"href":"http://pf.kakao.com/_xcFXaX","target":"_blank","rel":"noopener","className":"btn btn-pink w-full","children":"오픈채팅으로 혜택 문의"}]}]],[["$","script","script-0",{"src":"/andyou-website/_next/static/chunks/0wj93hbuw84x1.js","async":true}]],["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$9"}}]]
+d:[["children",{"s":{"n":"id","t":"d","k":"fbd17350-2378-4786-bd0a-4c7eb33d5a16","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@e","v":"$c","s":"$9"},"c":"$Qf"}]]
+a:[["children",{"s":"hidden-benefit","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@b","v":"$c","s":"$9"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/andyou-website/_next/static/chunks/25swkrofsi_x5.css","precedence":"next"}],["$","script","script-0",{"src":"/andyou-website/_next/static/chunks/31sbu18622s5f.js","async":true}]],["$","html",null,{"lang":"ko","children":[["$","head",null,{"children":["$","link",null,{"rel":"stylesheet","href":"https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"}]}],["$","body",null,{"children":[["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","div",null,{"className":"empty pt-32","children":[["$","p",null,{"className":"text-4xl","children":"🙈"}],["$","p",null,{"className":"mt-4 font-semibold text-[var(--ink)]","children":"페이지를 찾을 수 없어요"}],["$","$L6",null,{"href":"/","className":"btn btn-pink mt-6 px-8","children":"홈으로"}]]}],[]]}]}],["$","$L7",null,{}]]}]]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#ff5f7e"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"쓰리나인 스냅 · 앤유"}],["$","meta","1",{"name":"description","content":"아직도 친구가 사회보나요? 결혼식 사회는 앤유. 실시간 사회자 매칭, 축가·뮤지컬·연주·댄스까지."}],["$","link","2",{"rel":"manifest","href":"/andyou-website/manifest.webmanifest"}],["$","meta","3",{"name":"mobile-web-app-capable","content":"yes"}],["$","meta","4",{"name":"apple-mobile-web-app-title","content":"앤유"}],["$","meta","5",{"name":"apple-mobile-web-app-status-bar-style","content":"default"}],["$","link","6",{"rel":"icon","href":"/andyou-website/icon.svg"}],["$","link","7",{"rel":"apple-touch-icon","href":"/andyou-website/icon.svg"}],["$","$L1a","8",{}]]}]}],null]}],null]}],"p":"$@1b","v":null,"s":"$9"}},"u":"$@1c","b":"wk3SQ6vxTbfeURjdvSDgQ"}
+14:null
+9:300
+1c:true
+9:C
+e:"$undefined"
+b:"$undefined"
+8:"$undefined"
+1b:"$undefined"
+15:"$undefined"
