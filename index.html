@@ -3,820 +3,522 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>앤유 ANDYOU | 결혼식 사회자 · 축가 · 뮤지컬웨딩</title>
-<meta name="description" content="매년 2,000쌍 이상 예식 진행, 30여명의 전문 사회자. 결혼식 사회자·축가·뮤지컬웨딩은 앤유.">
+<title>앤유 (AND YOU) | 결혼식 사회자 매칭 플랫폼</title>
+<meta name="description" content="아직도 친구가 사회보나요? 결혼식 사회는 앤유. 예약 가능 여부 확인까지 딱 3초, 실시간 사회자 매칭.">
 <meta name="theme-color" content="#ffffff">
-<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="icon" href="https://andyoumc.com/icons/logo-andyou.png">
+<link rel="preconnect" href="https://andyoumc.com">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
-/* ===== Tokens (여기어때 메인 기준) ===== */
+/* ===== Tokens (andyoumc.com 앱 기준) ===== */
 :root{
-  --pri:#1d8bff; --pri-d:#0a74e6; --pri-50:#eaf4ff;
-  --ink:#222; --ink2:#444; --sub:#8b8b8b; --sub2:#666;
-  --line:#e9e9e9; --gray:#f5f7fa; --tile:#f2f3f5;
-  --red:#f94239; --yellow:#ffd233;
-  --r-sm:8px; --r:12px; --r-lg:16px;
-  --wrap:1180px; --gut:20px;
-  --shadow:0 2px 12px rgba(0,0,0,.08);
+  --pink:#ff5f7e; --pink-d:#f04468; --pink-50:#fff0f3;
+  --ink:#171717; --sub:#737373; --mute:#a3a3a3; --line:#e5e5e5; --line2:#f0f0f0;
+  --tag:#2563eb; --tag-bg:#eff6ff;
+  --violet:#573cfa; --cat:#6c5fff; --lav:#f0efff;
+  --gray:#f5f5f5;
+  --a-ink:#231718; --a-eyebrow:#e5848c; --a-line:#ede2e1;
+  --app-w:400px;
 }
 *,*::before,*::after{box-sizing:border-box}
 *{margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
-body{font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,system-ui,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;color:var(--ink);background:#fff;line-height:1.5;-webkit-font-smoothing:antialiased;word-break:keep-all}
+html,body{height:100%}
+body{font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased;word-break:keep-all;line-height:1.45}
 a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%}
-button,input,select,textarea{font:inherit;color:inherit}
-button{background:none;border:0;cursor:pointer}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 ul{list-style:none}
-svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+:focus-visible{outline:2px solid var(--pink);outline-offset:2px;border-radius:4px}
 .sr-only{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--ink);color:#fff;padding:10px 14px;border-radius:8px}
-.skip:focus{top:12px}
-:focus-visible{outline:2px solid var(--pri);outline-offset:2px;border-radius:6px}
-.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gut)}
+svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.noscroll{scrollbar-width:none}.noscroll::-webkit-scrollbar{display:none}
 
-/* ===== Header ===== */
-.hd{position:sticky;top:0;z-index:50;background:#fff;transition:box-shadow .2s}
-.hd.scrolled{box-shadow:0 1px 0 var(--line)}
-.hd .wrap{display:flex;align-items:center;height:64px;gap:24px}
-.logo img{height:40px;width:auto}
-.gnb{display:flex;gap:4px;margin-left:8px}
-.gnb a{padding:8px 12px;border-radius:8px;font-size:15px;font-weight:600;color:var(--ink2)}
-.gnb a:hover{background:var(--gray);color:var(--ink)}
-.hd-r{margin-left:auto;display:flex;align-items:center;gap:6px}
-.hd-link{font-size:14px;color:var(--sub2);padding:8px 10px}
-.hd-link:hover{color:var(--ink)}
-.hd-btn{background:var(--pri);color:#fff;font-weight:700;font-size:14px;padding:9px 16px;border-radius:8px}
-.hd-btn:hover{background:var(--pri-d)}
-.menu-btn{display:none;width:44px;height:44px;place-items:center;margin-right:-10px}
-.menu-btn svg{width:24px;height:24px}
-@media(max-width:1023px){.gnb,.hd-link,.hd-btn{display:none}.menu-btn{display:grid}}
-
-/* drawer */
-.drawer{position:fixed;inset:0;z-index:90;visibility:hidden}
-.drawer.open{visibility:visible}
-.drawer .dim{position:absolute;inset:0;background:rgba(0,0,0,.4);opacity:0;transition:opacity .25s}
-.drawer.open .dim{opacity:1}
-.drawer .panel{position:absolute;top:0;right:0;bottom:0;width:min(320px,86vw);background:#fff;transform:translateX(100%);transition:transform .25s;display:flex;flex-direction:column}
-.drawer.open .panel{transform:none}
-.drawer .ph{display:flex;justify-content:space-between;align-items:center;padding:12px 10px 12px 20px;border-bottom:1px solid var(--line)}
-.drawer nav a{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;font-weight:600;border-bottom:1px solid #f3f3f3}
-.drawer .pf{margin-top:auto;padding:20px;display:grid;gap:8px}
-
-/* ===== Hero / 검색 ===== */
-.hero{background:var(--gray);padding:20px 0 36px}
-.cats{display:flex;justify-content:center;gap:8px;margin-bottom:20px}
-.cat{display:flex;flex-direction:column;align-items:center;gap:6px;min-width:72px;font-size:13px;font-weight:500;color:var(--ink2);padding:2px}
-.cat .ic{width:52px;height:52px;border-radius:14px;background:#fff;display:grid;place-items:center;border:2px solid transparent;transition:border-color .15s,transform .15s}
-.cat .ic svg{width:26px;height:26px;stroke-width:1.8}
-.cat:hover .ic{transform:translateY(-2px)}
-.cat[aria-selected="true"]{color:var(--pri);font-weight:700}
-.cat[aria-selected="true"] .ic{border-color:var(--pri);background:var(--pri-50)}
-.c1{color:#1d8bff}.c2{color:#ff7a45}.c3{color:#a259ff}.c4{color:#ff4d8d}.c5{color:#16b48a}
-
-.search{background:#fff;border-radius:var(--r);box-shadow:var(--shadow);padding:4px 16px 16px;max-width:760px;margin:0 auto}
-.sf{display:flex;align-items:center;gap:10px;min-height:56px;border-bottom:1px solid var(--line);position:relative}
-.sf svg{color:var(--ink)}
-.sf input,.sf select{flex:1;min-width:0;border:0;outline:0;background:transparent;font-size:15px;font-weight:600;height:54px;appearance:none;-webkit-appearance:none}
-.sf input::placeholder{color:var(--sub);font-weight:400}
-.sf select{cursor:pointer;padding-right:18px}
-.sf .chev{position:absolute;right:0;pointer-events:none;color:var(--sub)}
-.sf:focus-within{border-bottom-color:var(--pri)}
-.sf-row{display:grid;grid-template-columns:1fr auto;gap:0 16px}
-.sf-row .sf:last-child{min-width:140px}
-.s-btn{display:block;width:100%;height:52px;border-radius:var(--r-sm);background:var(--pri);color:#fff;font-weight:700;font-size:16px;margin-top:16px;transition:background .15s}
-.s-btn:hover{background:var(--pri-d)}
-.s-hint{text-align:center;font-size:12px;color:var(--sub);margin-top:10px}
-.s-hint a{color:var(--sub2);text-decoration:underline;text-underline-offset:2px}
-
-@media(min-width:1024px){
-  .hero{padding:36px 0 48px}
-  .hero h1.vis{display:block}
-  .search{max-width:none;display:grid;grid-template-columns:1.4fr 1fr .8fr auto;align-items:center;gap:0;padding:8px 8px 8px 20px;border-radius:var(--r-lg)}
-  .search .sf{border-bottom:0;border-right:1px solid var(--line);padding:0 16px;min-height:56px}
-  .search .sf:first-child{padding-left:0}
-  .sf-row{display:contents}
-  .sf-row .sf:last-child{border-right:0}
-  .s-btn{margin:0;width:auto;padding:0 32px}
-  .s-hint{display:none}
+/* ===== Stage: desktop = 좌측 소개 + 우측 앱 ===== */
+.stage{display:flex;justify-content:center;min-height:100dvh;background:#fff}
+.intro{display:none}
+.app{position:relative;width:100%;max-width:var(--app-w);height:100dvh;background:#fff;display:flex;flex-direction:column;overflow:hidden}
+@media(min-width:768px){
+  .stage{background:linear-gradient(135deg,#ffe9ea 0%,#fff7f5 50%,#ffe2df 100%);align-items:center}
+  .app{border-radius:32px;height:88vh;max-height:900px;min-height:600px;box-shadow:0 0 0 1px rgba(0,0,0,.05),0 20px 60px rgba(229,132,140,.25)}
 }
-.hero h1{display:none;text-align:center;font-size:28px;font-weight:800;letter-spacing:-.02em;margin-bottom:24px}
-.hero h1 em{font-style:normal;color:var(--pri)}
+@media(min-width:1024px){
+  .stage{gap:64px}
+  .intro{display:flex;flex-direction:column;justify-content:center;width:520px;flex:none;color:var(--a-ink)}
+}
+.intro .logo{width:46px;height:40px;object-fit:contain}
+.intro .eyebrow{margin-top:40px;font-size:12px;font-weight:700;letter-spacing:3px;color:var(--a-eyebrow)}
+.intro h1{margin-top:12px;font-size:36px;font-weight:800;line-height:45px;letter-spacing:-.9px}
+.intro h1 em{font-style:normal;color:var(--pink)}
+.intro p{font-size:14px;line-height:22.75px;color:rgba(35,23,24,.7)}
+.intro .p1{margin-top:22px}
+.intro .p2{margin-top:14px}.intro .p2 b{color:var(--pink);font-weight:600}
+.intro .p3{margin-top:14px}
+.intro .hint{margin-top:30px;font-size:11px;color:rgba(35,23,24,.6);text-align:center}
+.dsearch{margin-top:8px;display:flex;align-items:center;height:50px;border:1px solid var(--a-line);border-radius:999px;background:#fff;padding:0 4px 0 6px;box-shadow:0 1px 3px rgba(229,132,140,.15);transition:box-shadow .2s}
+.dsearch:hover{box-shadow:0 4px 14px rgba(229,132,140,.25)}
+.dsearch span{flex:1;display:flex;align-items:center;gap:8px;padding:0 14px;font-size:14px;color:rgba(35,23,24,.75);height:24px}
+.dsearch span+span{border-left:1px solid var(--a-line)}
+.dsearch span img{width:16px;height:16px}
+.dsearch i{width:42px;height:42px;border-radius:50%;background:#e5848c;display:grid;place-items:center;flex:none}
+.dsearch i img{width:16px;height:16px;filter:brightness(0) invert(1)}
+.hashes{margin-top:24px;display:flex;gap:8px;flex-wrap:wrap}
+.hashes a{display:inline-flex;align-items:center;height:26px;padding:0 12px;border:1px solid var(--a-line);border-radius:999px;background:rgba(255,255,255,.7);font-size:12px;color:rgba(35,23,24,.7)}
+.hashes a:hover{background:#fff;color:var(--a-ink)}
+.intro .copy{margin-top:36px;font-size:11px;color:rgba(35,23,24,.55)}
 
-/* ===== Main panel ===== */
-main{background:#fff;border-radius:var(--r) var(--r) 0 0;margin-top:-12px;position:relative;padding:12px 0 72px}
-.sec{padding-top:44px}
-.sec:first-child{padding-top:24px}
-.sh{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;gap:12px}
-.sh h2{font-size:18px;font-weight:700;letter-spacing:-.01em}
-.sh p{font-size:13px;color:var(--sub);margin-top:2px}
-.more{display:inline-flex;align-items:center;gap:2px;font-size:14px;color:var(--sub2);white-space:nowrap;padding:4px 0}
-.more svg{width:16px;height:16px}
-.more:hover{color:var(--ink)}
-@media(min-width:1024px){.sh h2{font-size:22px}.sec{padding-top:60px}}
+/* ===== App: top ===== */
+.live{display:flex;align-items:center;gap:8px;height:40px;padding:0 12px 0 16px;background:var(--lav);font-size:13px;flex:none}
+.live .lb{display:flex;align-items:center;gap:4px;color:var(--pink);font-weight:600;font-size:12px}
+.live .lb img{width:12px;height:12px}
+.live .msg{flex:1;text-align:center;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;transition:opacity .3s}
+.live .msg b{color:var(--pink);font-weight:800;font-size:14px}
+.live .x{width:28px;height:28px;display:grid;place-items:center;color:var(--sub)}
+.live .x svg{width:16px;height:16px}
+.live[hidden]{display:none}
 
-/* carousel */
-.car-wrap{position:relative}
-.car{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 calc(var(--gut)*-1);padding:2px var(--gut) 4px;scroll-padding:0 var(--gut);overscroll-behavior-x:contain}
-.car::-webkit-scrollbar{display:none}
-.car>*{scroll-snap-align:start;flex:none}
-.nav-btn{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.15);display:none;place-items:center;z-index:2;transition:opacity .15s}
-.nav-btn.prev{left:-20px}.nav-btn.next{right:-20px}
-.nav-btn[disabled]{opacity:0;pointer-events:none}
-@media(min-width:1024px) and (hover:hover){.nav-btn{display:grid}.car{margin:0;padding:2px 0 4px;scroll-padding:0}}
-.dots{display:flex;justify-content:center;gap:6px;margin-top:16px}
-.dots button{width:6px;height:6px;border-radius:50%;background:#d9d9d9;padding:0;transition:all .2s}
-.dots button[aria-current="true"]{background:var(--pri)}
+.scroll{flex:1;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scroll-behavior:smooth;scrollbar-width:none}
+.scroll::-webkit-scrollbar{display:none}
+.hd{background:#fff}
+.hd-row{display:flex;align-items:center;gap:12px;padding:8px 16px}
+.hd-row .logo{width:36px;height:32px;object-fit:contain;flex:none}
+.sbar{flex:1;display:flex;align-items:center;gap:8px;height:40px;padding:0 14px;border:1px solid #d4d4d4;border-radius:8px;font-size:14px;color:var(--mute)}
+.sbar svg{width:18px;height:18px;color:var(--sub)}
+.tabs{display:flex;gap:24px;overflow-x:auto;padding:0 16px;border-bottom:1px solid var(--line)}
+.tabs a{flex:none;padding:12px 2px 11px;font-size:15px;color:var(--ink);border-bottom:2px solid transparent}
+.tabs a:hover{border-bottom-color:var(--pink);color:var(--pink)}
 
-/* 이벤트 카드 */
-.ev{width:min(86vw,320px);height:130px;background:var(--tile);border-radius:var(--r);display:flex;align-items:center;justify-content:space-between;padding:0 16px 0 20px;gap:10px;overflow:hidden}
-.ev small{display:block;font-size:13px;color:var(--ink2);margin-bottom:4px}
-.ev strong{display:block;font-size:20px;font-weight:800;line-height:1.3;letter-spacing:-.02em;white-space:pre-line}
-.ev img{width:100px;height:100px;border-radius:50%;object-fit:cover;flex:none;background:#ddd}
-@media(min-width:1024px){.ev{width:calc((100% - 24px)/3)}}
+/* banner */
+.banner{position:relative;margin:16px 16px 0;border-radius:16px;overflow:hidden;aspect-ratio:368/204;background:#fde3e8}
+.banner .track{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory}
+.banner a{flex:0 0 100%;scroll-snap-align:start}
+.banner img{width:100%;height:100%;object-fit:cover}
+.banner .cnt{position:absolute;right:12px;bottom:12px;background:rgba(0,0,0,.45);color:#fff;font-size:12px;padding:3px 9px;border-radius:999px;pointer-events:none}
 
-/* 서비스 타일 (인기 여행지) */
-.tile{width:116px;aspect-ratio:1;border-radius:var(--r-sm);overflow:hidden;position:relative;background:#ddd}
-.tile img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
-.tile:hover img{transform:scale(1.05)}
-.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.5),transparent 55%)}
-.tile span{position:absolute;left:10px;bottom:9px;z-index:1;color:#fff;font-size:14px;font-weight:700}
-@media(min-width:1024px){.tile{width:calc((100% - 60px)/6)}}
+/* icon grid */
+.grid10{display:grid;grid-template-columns:repeat(5,1fr);gap:18px 0;padding:22px 8px 8px}
+.grid10 a{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:13px;color:#262626}
+.grid10 img{width:40px;height:40px;transition:transform .15s}
+.grid10 a:hover img{transform:translateY(-2px)}
 
-/* 포함 혜택 */
-.perks{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:20px}
-.perk{background:var(--gray);border-radius:var(--r);padding:14px 12px;text-align:center}
-.perk b{display:block;font-size:18px;font-weight:800;color:var(--pri)}
-.perk span{font-size:12px;color:var(--sub2);line-height:1.4;display:block;margin-top:2px}
-@media(min-width:1024px){.perks{grid-template-columns:repeat(6,1fr)}}
+/* section */
+.sec{padding:28px 0 8px}
+.sec.gray{background:#f7f7f8;padding-bottom:24px;margin-top:20px}
+.sh{display:flex;align-items:flex-end;justify-content:space-between;padding:0 16px;margin-bottom:12px;gap:8px}
+.sh h2{font-size:18px;font-weight:600;letter-spacing:-.01em}
+.sh p{font-size:14px;color:var(--sub);margin-top:2px}
+.sh .more{display:flex;align-items:center;font-size:13px;color:#525252;white-space:nowrap}
+.sh .more svg{width:16px;height:16px}
+.sh.inline{align-items:center}
+.sh.inline h2{display:flex;align-items:center;gap:6px}
+.sh.inline h2 img{width:22px;height:22px}
+.sh.inline h2 small{font-size:12px;color:var(--pink);font-weight:400;padding-left:8px;margin-left:2px;border-left:1px solid #d4d4d4}
+.hs{display:flex;gap:8px;overflow-x:auto;padding:0 16px;scroll-snap-type:x proximity;scroll-padding:0 16px}
+.hs>*{flex:none;scroll-snap-align:start}
 
-/* chips */
-.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 calc(var(--gut)*-1) 16px;padding:0 var(--gut)}
-.chips::-webkit-scrollbar{display:none}
-.chip{flex:none;height:36px;padding:0 16px;border:1px solid #ddd;border-radius:999px;font-size:14px;font-weight:500;color:var(--ink2);background:#fff;transition:all .15s}
-.chip:hover{border-color:#bbb}
-.chip[aria-pressed="true"]{background:var(--pri);border-color:var(--pri);color:#fff;font-weight:700}
-@media(min-width:1024px){.chips{margin:0 0 16px;padding:0}}
+/* 제휴 혜택 */
+.bn{width:100px}
+.bn .th{width:100px;height:100px;border-radius:8px;overflow:hidden;background:#fafafa}
+.bn .th img{width:100%;height:100%;object-fit:cover}
+.cat{display:inline-block;margin-top:8px;font-size:11px;font-weight:500;color:var(--cat);background:var(--lav);border-radius:4px;padding:1px 6px}
+.bn b{display:block;margin-top:4px;font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bn span{display:block;font-size:12px;color:var(--sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 
-/* 상품 카드 (인기 추천 숙소) */
-.card{width:150px;display:block;position:relative}
-.card .thumb{position:relative;aspect-ratio:1;border-radius:var(--r-sm);overflow:hidden;background:#eee}
-.card .thumb img{width:100%;height:100%;object-fit:cover;object-position:center 20%;transition:transform .3s}
-.card:hover .thumb img{transform:scale(1.04)}
-.heart{position:absolute;top:6px;right:6px;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.9);display:grid;place-items:center;color:#999;z-index:1}
-.heart svg{width:20px;height:20px}
-.heart[aria-pressed="true"]{color:var(--red)}
+/* tags & price */
+.tags{display:flex;gap:4px;flex-wrap:wrap;margin-top:6px}
+.tags span{font-size:12px;color:var(--tag);background:var(--tag-bg);border-radius:4px;padding:2px 6px}
+.pr{margin-top:8px;font-size:14px;font-weight:500}
+.pr s{display:block;color:var(--mute);font-weight:400;font-size:13px}
+.pr em{font-style:normal;color:var(--violet);margin-right:4px}
+.heart{width:32px;height:32px;display:grid;place-items:center;color:#a3a3a3}
+.heart svg{width:24px;height:24px;stroke-width:1.8}
+.heart[aria-pressed="true"]{color:var(--pink)}
 .heart[aria-pressed="true"] svg{fill:currentColor}
-.tag{position:absolute;left:8px;bottom:8px;display:inline-flex;align-items:center;gap:3px;height:24px;padding:0 8px;border-radius:12px;background:var(--yellow);font-size:12px;font-weight:700;color:var(--ink)}
-.tag svg{width:12px;height:12px;stroke-width:2.5}
-.card .meta{font-size:11px;color:var(--sub);margin-top:10px}
-.card h3{font-size:14px;font-weight:700;margin-top:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.card .desc{font-size:12px;color:var(--sub);margin-top:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.card .cta{margin-top:8px;font-size:13px;font-weight:700;color:var(--pri)}
-.empty{padding:32px 0;text-align:center;color:var(--sub);font-size:14px;width:100%}
-@media(min-width:1024px){.card{width:calc((100% - 48px)/5)}}
+.heart.on-img{position:absolute;top:6px;right:6px;color:#fff;filter:drop-shadow(0 1px 2px rgba(0,0,0,.35))}
+.heart.on-img svg{fill:rgba(255,255,255,.35)}
+.heart.on-img[aria-pressed="true"]{color:var(--pink)}
+.heart.on-img[aria-pressed="true"] svg{fill:var(--pink)}
 
-/* 가격 카드 */
-.pcard{width:180px}
-.pcard .thumb{aspect-ratio:4/3}
-.price{margin-top:8px}
-.price .was{display:flex;align-items:center;gap:4px;font-size:13px}
-.price .pct{color:var(--red);font-weight:700}
-.price s{color:#bbb}
-.price b{display:block;font-size:17px;font-weight:800;letter-spacing:-.01em}
-.price b small{font-size:13px;font-weight:600;margin-left:1px}
-.pcard .desc{white-space:normal;line-height:1.4;height:34px;overflow:hidden}
-.note{font-size:12px;color:var(--sub);margin-top:14px;line-height:1.6}
-@media(min-width:1024px){.pcard{width:calc((100% - 48px)/5)}}
+/* 랭킹 */
+.rank{padding:0 16px}
+.rank li{display:flex;gap:12px;padding:8px 0}
+.rank .th{position:relative;width:116px;height:116px;border-radius:8px;overflow:hidden;flex:none;background:#eee}
+.rank .th img{width:100%;height:100%;object-fit:cover}
+.rank .no{position:absolute;left:0;bottom:0;background:#000;color:#fff;font-size:10px;font-weight:700;padding:2px 6px;border-top-right-radius:8px}
+.rank .bd{flex:1;min-width:0;padding-top:4px}
+.rank .nm{display:flex;align-items:center;gap:4px;font-size:16px;font-weight:600}
+.rank .nm img{width:22px;height:22px}
+.rank .top{display:flex;justify-content:space-between;align-items:flex-start}
 
-/* 공지 리스트 */
-.list li+li{border-top:1px solid #f1f1f1}
-.list a{display:flex;align-items:center;gap:14px;padding:14px 0}
-.list img{width:56px;height:56px;border-radius:var(--r-sm);object-fit:cover;flex:none;background:#eee}
-.list b{display:block;font-size:15px;font-weight:600}
-.list span{font-size:13px;color:var(--sub)}
-.list svg{margin-left:auto;color:#bbb}
+/* 프로모션 */
+.promo{width:232px;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.promo .th{aspect-ratio:1;background:#eee}
+.promo .th img{width:100%;height:100%;object-fit:cover}
+.promo .bd{padding:12px 16px 16px}
+.promo b{font-size:16px;font-weight:600}
 
-/* ===== 예약 폼 ===== */
-.rsv-box{background:var(--gray);border-radius:var(--r-lg);padding:24px 16px}
-@media(min-width:768px){.rsv-box{padding:32px}}
-.rsv-grid{display:grid;gap:20px}
-@media(min-width:1024px){.rsv-grid{grid-template-columns:320px 1fr;gap:40px}.rsv-aside{position:sticky;top:88px;align-self:start}}
-.rsv-aside h3{font-size:20px;font-weight:800;line-height:1.35}
-.rsv-aside p{font-size:14px;color:var(--sub2);margin-top:8px}
-.rsv-aside .tel{display:flex;align-items:center;gap:8px;margin-top:16px;font-size:20px;font-weight:800}
-.rsv-aside ul{margin-top:16px;display:grid;gap:6px;font-size:13px;color:var(--sub2)}
-.rsv-aside li{display:flex;gap:6px}
-.rsv-aside li svg{width:16px;height:16px;color:var(--pri);margin-top:2px}
-form.rsv{background:#fff;border-radius:var(--r);padding:20px 16px}
-@media(min-width:768px){form.rsv{padding:28px}}
-fieldset{border:0;min-width:0}
-fieldset+fieldset{margin-top:24px;padding-top:24px;border-top:1px solid #f1f1f1}
-legend{font-size:15px;font-weight:700;margin-bottom:12px;display:flex;align-items:center;gap:6px}
-legend .n{width:20px;height:20px;border-radius:50%;background:var(--ink);color:#fff;font-size:12px;display:grid;place-items:center}
-.f2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.f3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-@media(max-width:559px){.f2.stack{grid-template-columns:1fr}.f3{grid-template-columns:1fr}}
-.fld label,.lbl{display:block;font-size:13px;font-weight:600;color:var(--ink2);margin-bottom:6px}
-.req{color:var(--red);margin-left:2px}
-.fld input,.fld select,.fld textarea{width:100%;height:48px;border:1px solid #ddd;border-radius:var(--r-sm);padding:0 14px;background:#fff;font-size:15px;outline:0;transition:border-color .15s,box-shadow .15s}
-.fld textarea{height:auto;padding:12px 14px;resize:vertical;min-height:96px}
-.fld input::placeholder,.fld textarea::placeholder{color:#aaa}
-.fld input:focus,.fld select:focus,.fld textarea:focus{border-color:var(--pri);box-shadow:0 0 0 3px var(--pri-50)}
-.fld.err input{border-color:var(--red)}
-.fld .msg{display:none;font-size:12px;color:var(--red);margin-top:4px}
-.fld.err .msg{display:block}
-.mt{margin-top:12px}
-.opts{display:flex;flex-wrap:wrap;gap:8px}
-.opt input{position:absolute;opacity:0;pointer-events:none}
-.opt span{display:inline-flex;align-items:center;height:40px;padding:0 16px;border:1px solid #ddd;border-radius:999px;font-size:14px;cursor:pointer;background:#fff;transition:all .15s}
-.opt input:checked+span{background:var(--pri-50);border-color:var(--pri);color:var(--pri);font-weight:700}
-.opt input:focus-visible+span{outline:2px solid var(--pri);outline-offset:2px}
-.help{font-size:12px;color:var(--sub);margin-top:6px}
-.agree{display:flex;align-items:flex-start;gap:8px;font-size:14px;margin-top:20px}
-.agree input{width:20px;height:20px;accent-color:var(--pri);margin-top:1px;flex:none}
-details.pv{margin:8px 0 0 28px;font-size:12px;color:var(--sub2)}
-details.pv summary{cursor:pointer;color:var(--sub);text-decoration:underline;text-underline-offset:2px;width:max-content}
-details.pv p{margin-top:6px;background:var(--gray);padding:10px 12px;border-radius:8px;line-height:1.6}
-.agree-err{display:none;font-size:12px;color:var(--red);margin:4px 0 0 28px}
-.agree-err.on{display:block}
-.submit{width:100%;height:56px;border-radius:var(--r-sm);background:var(--pri);color:#fff;font-size:16px;font-weight:700;margin-top:20px;transition:background .15s}
-.submit:hover{background:var(--pri-d)}
-.done{display:none;text-align:center;padding:40px 16px}
-.done .ok{width:56px;height:56px;border-radius:50%;background:var(--pri-50);color:var(--pri);display:grid;place-items:center;margin:0 auto 14px}
-.done .ok svg{width:28px;height:28px;stroke-width:2.5}
-.done h3{font-size:20px}
-.done p{color:var(--sub2);font-size:14px;margin-top:6px}
+/* 이미지 카드 */
+.ic{position:relative;display:block}
+.ic .th{position:relative;aspect-ratio:1;border-radius:8px;overflow:hidden;background:#eee}
+.ic .th img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.ic:hover .th img{transform:scale(1.04)}
+.ic b{display:block;margin-top:8px;font-size:15px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ic .p{font-size:14px;font-weight:500;margin-top:2px}
+.song{width:172px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:16px 12px;padding:0 16px}
 
-/* ===== Footer ===== */
-footer{background:var(--gray);padding:40px 0 calc(100px + env(safe-area-inset-bottom));font-size:13px;color:var(--sub2)}
-@media(min-width:1024px){footer{padding-bottom:48px}}
-.ft-top{display:grid;gap:28px}
-@media(min-width:1024px){.ft-top{grid-template-columns:1.3fr 1fr 1fr 1fr}}
-footer h4{font-size:15px;color:var(--ink2);font-weight:700;margin-bottom:12px}
-.ft-cs p{margin-bottom:12px}
-.pill-row{display:flex;gap:8px;flex-wrap:wrap}
-.pill{display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 16px;background:#fff;border:1px solid #ddd;border-radius:var(--r-sm);font-weight:700;color:var(--ink);font-size:14px}
-.pill svg{width:16px;height:16px;color:var(--sub2)}
-.pill:hover{border-color:#bbb}
-.ft-col a{display:block;padding:4px 0;color:var(--sub2)}
-.ft-col a:hover{color:var(--ink)}
-.biz{margin-top:32px;padding-top:24px;border-top:1px solid #e3e5e8;line-height:1.8;font-size:12px;color:var(--sub)}
-.biz b{color:var(--ink2);font-size:13px;display:block;margin-bottom:4px}
-.biz i{font-style:normal;color:#ccc;margin:0 6px}
+.note{display:block;margin:28px 16px 4px;border-radius:12px;overflow:hidden}
 
-/* ===== Mobile bottom bar / top ===== */
-.mbar{position:fixed;left:0;right:0;bottom:0;z-index:40;background:#fff;border-top:1px solid var(--line);padding:8px 12px calc(8px + env(safe-area-inset-bottom));display:grid;grid-template-columns:auto auto 1fr;gap:8px;transform:translateY(0);transition:transform .25s}
-.mbar.hide{transform:translateY(110%)}
-.mbar a{height:48px;border-radius:var(--r-sm);display:flex;align-items:center;justify-content:center;gap:6px;font-weight:700;font-size:14px}
-.mbar .sq{width:56px;flex-direction:column;gap:0;font-size:11px;font-weight:500;color:var(--ink2);border:1px solid var(--line)}
-.mbar .sq svg{width:18px;height:18px}
-.mbar .go{background:var(--pri);color:#fff;font-size:16px}
-@media(min-width:1024px){.mbar{display:none}}
-.top{position:fixed;right:16px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:39;width:44px;height:44px;border-radius:50%;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.15);display:grid;place-items:center;opacity:0;visibility:hidden;transition:opacity .2s}
-.top.on{opacity:1;visibility:visible}
-@media(min-width:1024px){.top{bottom:24px;right:24px}}
+/* footer */
+.ft{background:var(--gray);margin-top:32px;padding:24px 16px 32px;font-size:12px;color:#525252}
+.ft .lk{display:flex;gap:12px;font-size:12px;color:var(--ink)}
+.ft .lk a+a{padding-left:12px;border-left:1px solid #d4d4d4}
+.ft h3{margin:14px 0 10px;font-size:14px;font-weight:600;color:var(--ink)}
+.ft p{line-height:1.75;color:#525252}
 
-@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+/* bottom nav */
+.bnav{flex:none;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);background:#fff;padding:6px 0 calc(6px + env(safe-area-inset-bottom));position:relative;z-index:30}
+.bnav a{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:12px;color:var(--mute);padding:4px 0}
+.bnav svg{width:24px;height:24px;fill:currentColor;stroke:none}
+.bnav a[aria-current="page"]{color:var(--pink)}
+
+/* floating */
+.fl{position:absolute;right:14px;bottom:76px;z-index:25;display:flex;flex-direction:column;gap:12px;align-items:center}
+.fl button{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.15)}
+.fl .up{background:#fff;color:var(--ink);opacity:0;visibility:hidden;transition:opacity .2s}
+.fl .up.on{opacity:1;visibility:visible}
+.fl .help{background:var(--pink);color:#fff;width:54px;height:54px}
+.fl .help svg{width:26px;height:26px}
+
+/* help sheet */
+.sheet{position:absolute;inset:0;z-index:40;visibility:hidden}
+.sheet.open{visibility:visible}
+.sheet .dim{position:absolute;inset:0;background:rgba(0,0,0,.4);opacity:0;transition:opacity .2s}
+.sheet.open .dim{opacity:1}
+.sheet .box{position:absolute;right:14px;bottom:76px;width:260px;background:#fff;border-radius:20px;padding:20px;transform:translateY(12px) scale(.97);opacity:0;transform-origin:bottom right;transition:all .2s}
+.sheet.open .box{transform:none;opacity:1}
+.sheet h3{font-size:18px;font-weight:700;line-height:1.35}
+.sheet h3 em{font-style:normal;color:var(--pink)}
+.sheet .main{display:flex;align-items:center;justify-content:space-between;margin-top:14px;background:var(--pink);color:#fff;border-radius:14px;padding:14px 16px;font-weight:700;line-height:1.3}
+.sheet .main small{display:block;font-weight:500;opacity:.85;font-size:12px}
+.sheet .ops{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.sheet .ops a{display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 0;border-radius:12px;background:#fafafa;font-size:12px;color:#404040}
+.sheet .ops svg{width:22px;height:22px;color:var(--pink)}
+.sheet .close{position:absolute;top:14px;right:14px;width:28px;height:28px;display:grid;place-items:center;color:var(--sub)}
+
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 
-<!-- SVG icon sprite -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="i-mic" viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></symbol>
-  <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></symbol>
-  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/></symbol>
-  <symbol id="i-dance" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2"/><path d="M8 22l2-6 2 2v4M16 22l-2-8M6 10l4-2h4l4 2M10 8l-1 6M14 8l.5 4"/></symbol>
-  <symbol id="i-won" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M6 9l1.5 6L9 10l1.5 5L12 9M14 12h6"/></symbol>
-  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
-  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
-  <symbol id="i-box" viewBox="0 0 24 24"><path d="M20 12v10H4V12M2 7h20v5H2zM12 22V7M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></symbol>
-  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
-  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.3 9.3 0 0 1-3.6-.7L3 21l1.6-4.4A8 8 0 0 1 3 11.5 8.6 8.6 0 0 1 12 3a8.6 8.6 0 0 1 9 8.5z"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></symbol>
   <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></symbol>
-  <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></symbol>
-  <symbol id="i-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
-  <symbol id="i-up" viewBox="0 0 24 24"><path d="M18 15l-6-6-6 6"/></symbol>
-  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
   <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></symbol>
   <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></symbol>
-  <symbol id="i-play" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></symbol>
-  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></symbol>
+  <symbol id="i-headset" viewBox="0 0 24 24"><path d="M3 14v-2a9 9 0 0 1 18 0v2"/><path d="M21 15a2 2 0 0 1-2 2h-1v-6h1a2 2 0 0 1 2 2zM3 15a2 2 0 0 0 2 2h1v-6H5a2 2 0 0 0-2 2z"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.3 9.3 0 0 1-3.6-.7L3 21l1.6-4.4A8 8 0 0 1 3 11.5 8.6 8.6 0 0 1 12 3a8.6 8.6 0 0 1 9 8.5z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><path d="M20 12v10H4V12M2 7h20v5H2zM12 22V7M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></symbol>
+  <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
+  <symbol id="i-yt" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z"/></symbol>
+  <symbol id="n-home" viewBox="0 0 24 24"><path d="M4 10.5 12 4l8 6.5V19a2 2 0 0 1-2 2h-3.5v-5.5h-5V21H6a2 2 0 0 1-2-2z"/></symbol>
+  <symbol id="n-search" viewBox="0 0 24 24"><circle cx="10" cy="7.5" r="4"/><path d="M2.5 20c0-4 3.4-7 7.5-7 1.2 0 2.3.2 3.3.7a5.5 5.5 0 0 0-.8 6.3z"/><circle cx="17.5" cy="16.5" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M20 19l2 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="n-heart" viewBox="0 0 24 24"><path d="M12 21 4.6 13.8C3 12.3 2 10.6 2 8.5A5.5 5.5 0 0 1 7.5 3c1.8 0 3 .5 4.5 2 1.5-1.5 2.7-2 4.5-2A5.5 5.5 0 0 1 22 8.5c0 2.1-1 3.8-2.6 5.3z"/></symbol>
+  <symbol id="n-user" viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="4.5"/><path d="M3 21c0-4.4 4-7.5 9-7.5s9 3.1 9 7.5z"/></symbol>
 </svg>
 
-<a class="skip" href="#main">본문 바로가기</a>
+<div class="stage">
 
-<!-- Header -->
-<header class="hd" id="hd">
-  <div class="wrap">
-    <a class="logo" href="#" aria-label="앤유 홈"><img src="https://wedding-andyou.com/image/logo.jpg" alt="ANDYOU" width="62" height="40"></a>
-    <nav class="gnb" aria-label="주요 메뉴">
-      <a href="#mc">사회자</a>
-      <a href="#services">서비스</a>
-      <a href="#price">가격</a>
-      <a href="#notice">안내</a>
+  <!-- 데스크톱 좌측 소개 -->
+  <aside class="intro" aria-label="앤유 소개">
+    <a href="https://andyoumc.com/home"><img class="logo" src="https://andyoumc.com/icons/logo-andyou.png" alt="앤유 ANDYOU"></a>
+    <p class="eyebrow">ANDYOU · 앤유</p>
+    <h1>결혼식의 모든 순간,<br><em>앤유</em>가 함께합니다.</h1>
+    <p class="p1">아직도 친구가 사회보나요?</p>
+    <p class="p2">결혼식 사회는 <b>앤유</b></p>
+    <p class="p3">예약 가능 여부 확인까지 딱 3초, 기다림 없는<br>실시간 사회자 매칭</p>
+    <p class="hint">날짜, 시간, 장소를 검색해 보세요</p>
+    <a class="dsearch" href="https://andyoumc.com/search-wizard" aria-label="날짜, 시간, 장소로 사회자 검색">
+      <span><img src="https://andyoumc.com/icons/desktop/calendar.svg" alt="">날짜</span>
+      <span><img src="https://andyoumc.com/icons/desktop/clock.svg" alt="">시간</span>
+      <span><img src="https://andyoumc.com/icons/desktop/pin.svg" alt="">장소</span>
+      <i><img src="https://andyoumc.com/icons/desktop/search.svg" alt=""></i>
+    </a>
+    <nav class="hashes" aria-label="빠른 카테고리">
+      <a href="https://andyoumc.com/mc">#사회자</a>
+      <a href="https://andyoumc.com/category/song">#축가</a>
+      <a href="https://andyoumc.com/category/musical">#뮤지컬</a>
+      <a href="https://andyoumc.com/category/dance">#댄스</a>
+      <a href="https://andyoumc.com/category/play">#현악</a>
     </nav>
-    <div class="hd-r">
-      <a class="hd-link" href="http://pf.kakao.com/_fNJlxj" target="_blank" rel="noopener">카카오톡 상담</a>
-      <a class="hd-link" href="tel:010-8810-0485">010-8810-0485</a>
-      <a class="hd-btn" href="#reserve">예약 문의</a>
-      <button class="menu-btn" id="menuBtn" aria-label="메뉴 열기" aria-expanded="false" aria-controls="drawer"><svg class="i"><use href="#i-menu"/></svg></button>
-    </div>
-  </div>
-</header>
+    <p class="copy">© 2026 앤유 · 결혼식 사회자 매칭 플랫폼</p>
+  </aside>
 
-<div class="drawer" id="drawer" aria-hidden="true">
-  <div class="dim" data-close></div>
-  <div class="panel" role="dialog" aria-modal="true" aria-label="전체 메뉴">
-    <div class="ph"><img src="https://wedding-andyou.com/image/logo.jpg" alt="ANDYOU" height="36" style="height:36px;width:auto"><button class="menu-btn" style="display:grid" data-close aria-label="메뉴 닫기"><svg class="i"><use href="#i-x"/></svg></button></div>
-    <nav aria-label="전체 메뉴">
-      <a href="#mc" data-close>사회자 <svg class="i"><use href="#i-right"/></svg></a>
-      <a href="#services" data-close>서비스 둘러보기 <svg class="i"><use href="#i-right"/></svg></a>
-      <a href="#price" data-close>가격 안내 <svg class="i"><use href="#i-right"/></svg></a>
-      <a href="#notice" data-close>약관 · THE MAY 전속 <svg class="i"><use href="#i-right"/></svg></a>
-      <a href="#reserve" data-close>예약 문의 <svg class="i"><use href="#i-right"/></svg></a>
-    </nav>
-    <div class="pf">
-      <a class="pill" href="tel:010-8810-0485"><svg class="i"><use href="#i-phone"/></svg>010-8810-0485</a>
-      <a class="pill" href="http://pf.kakao.com/_fNJlxj" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>카카오톡 상담</a>
+  <!-- 앱 -->
+  <div class="app" id="app">
+    <div class="live" id="live" role="status">
+      <span class="lb"><img src="https://andyoumc.com/icons/live-graph.svg" alt="">LIVE</span>
+      <span class="msg" id="liveMsg">지금까지 <b>16,806건</b>의 매칭이 이루어졌어요</span>
+      <button class="x" id="liveX" aria-label="닫기"><svg class="i"><use href="#i-x"/></svg></button>
     </div>
+
+    <div class="scroll" id="scroll">
+      <header class="hd">
+        <div class="hd-row">
+          <a href="#" aria-label="앤유 홈"><img class="logo" src="https://andyoumc.com/icons/logo-andyou.png" alt="앤유"></a>
+          <a class="sbar" href="https://andyoumc.com/search-wizard"><svg class="i"><use href="#i-search"/></svg>사회자, 날짜, 장소를 검색해보세요.</a>
+        </div>
+        <nav class="tabs noscroll" aria-label="카테고리">
+          <a href="https://andyoumc.com/mc">사회자</a>
+          <a href="https://andyoumc.com/category/song">축가</a>
+          <a href="https://andyoumc.com/reviews">앤유후기</a>
+          <a href="https://andyoumc.com/category/musical">뮤지컬웨딩</a>
+          <a href="https://andyoumc.com/category/play">연주</a>
+          <a href="https://andyoumc.com/category/dance">댄스</a>
+          <a href="https://andyoumc.com/category/firstbirthday">돌잔치</a>
+          <a href="https://andyoumc.com/category/promotion">프로모션</a>
+        </nav>
+      </header>
+
+      <main>
+        <!-- 배너 -->
+        <section class="banner" aria-roledescription="carousel" aria-label="이벤트 배너">
+          <div class="track noscroll" id="banTrack"></div>
+          <span class="cnt" id="banCnt" aria-live="polite">1/6</span>
+        </section>
+
+        <!-- 아이콘 메뉴 -->
+        <nav class="grid10" id="grid10" aria-label="서비스 메뉴"></nav>
+
+        <!-- 제휴 혜택 -->
+        <section class="sec" aria-labelledby="t-bn">
+          <div class="sh inline"><h2 id="t-bn"><img src="https://andyoumc.com/icons/home/gift.svg" alt="">제휴 혜택<small>앤유와 함께, 더 많은 혜택을!</small></h2>
+            <a class="more" href="https://andyoumc.com/hidden-benefit" aria-label="제휴 혜택 전체보기"><svg class="i"><use href="#i-right"/></svg></a></div>
+          <div class="hs noscroll" id="benefits"></div>
+        </section>
+
+        <!-- 인기 사회자 랭킹 -->
+        <section class="sec" aria-labelledby="t-rank">
+          <div class="sh"><div><h2 id="t-rank">인기 사회자 랭킹(TOP 5)</h2><p>앤유에서 가장 인기많은 사회자</p></div>
+            <a class="more" href="https://andyoumc.com/mc">전체보기<svg class="i"><use href="#i-right"/></svg></a></div>
+          <ol class="rank" id="rank"></ol>
+        </section>
+
+        <!-- 프로모션 ZONE -->
+        <section class="sec gray" aria-labelledby="t-promo">
+          <div class="sh"><div><h2 id="t-promo">프로모션 ZONE</h2><p>특별 할인가로 만나는 사회자</p></div>
+            <a class="more" href="https://andyoumc.com/category/promotion">전체보기<svg class="i"><use href="#i-right"/></svg></a></div>
+          <div class="hs noscroll" id="promo" style="gap:12px"></div>
+        </section>
+
+        <a class="note" href="https://andyoumc.com/secret-note"><img loading="lazy" src="https://andyoumc.com/backend-api/v1/upload/b3015a0d-5841-42f8-bd65-c26f5e68260e/file" alt="앤유 독점 비밀노트 - 결혼식 식순 꿀팁 & 2026 트렌드 음원 리스트"></a>
+
+        <!-- 축가 -->
+        <section class="sec" aria-labelledby="t-song">
+          <div class="sh"><div><h2 id="t-song">축가</h2><p>두 분의 시작에 어울리는 단 한 곡</p></div>
+            <a class="more" href="https://andyoumc.com/category/song">전체보기<svg class="i"><use href="#i-right"/></svg></a></div>
+          <div class="hs noscroll" id="song" style="gap:12px"></div>
+        </section>
+
+        <section class="sec" aria-labelledby="t-mu">
+          <div class="sh"><div><h2 id="t-mu">뮤지컬 웨딩</h2><p>잊지 못할 무대 같은 결혼식</p></div>
+            <a class="more" href="https://andyoumc.com/category/musical">전체보기<svg class="i"><use href="#i-right"/></svg></a></div>
+          <div class="g2" id="musical"></div>
+        </section>
+
+        <section class="sec" aria-labelledby="t-play">
+          <div class="sh"><div><h2 id="t-play">연주</h2><p>공간을 채우는 라이브 선율</p></div>
+            <a class="more" href="https://andyoumc.com/category/play">전체보기<svg class="i"><use href="#i-right"/></svg></a></div>
+          <div class="g2" id="play"></div>
+        </section>
+
+        <section class="sec" aria-labelledby="t-dance">
+          <div class="sh"><div><h2 id="t-dance">댄스</h2><p>축하의 순간을 더 특별하게</p></div>
+            <a class="more" href="https://andyoumc.com/category/dance">전체보기<svg class="i"><use href="#i-right"/></svg></a></div>
+          <div class="g2" id="dance"></div>
+        </section>
+      </main>
+
+      <footer class="ft">
+        <div class="lk"><a href="https://forms.gle/9EZ7FoM5W82nu7BE6" target="_blank" rel="noopener">사회자신청</a><a href="https://forms.gle/g67yvA39hhiyeVxUA" target="_blank" rel="noopener">광고문의</a></div>
+        <h3>(주) 앤유 ANDYOU</h3>
+        <p>대표자: 김동건<br>
+        주소: 전북특별자치도 전주시 완산구 홍산북로 84-20, 4층 401-a-38호 (효자동3가)<br>
+        사업자등록번호: 441-86-03895<br>
+        대표전화: <a href="tel:1555-2431">1555-2431</a><br>
+        이메일: nu0486@naver.com<br>
+        COPYRIGHT (C) 2021 ANDYOU. All Rights Reserved</p>
+      </footer>
+    </div>
+
+    <div class="fl">
+      <button class="up" id="up" aria-label="맨 위로"><svg class="i"><use href="#i-up"/></svg></button>
+      <button class="help" id="helpBtn" aria-label="상담 메뉴 열기" aria-expanded="false" aria-controls="sheet"><svg class="i"><use href="#i-headset"/></svg></button>
+    </div>
+
+    <div class="sheet" id="sheet" aria-hidden="true">
+      <div class="dim" data-close></div>
+      <div class="box" role="dialog" aria-modal="true" aria-labelledby="sheetT">
+        <button class="close" data-close aria-label="메뉴 닫기"><svg class="i"><use href="#i-x"/></svg></button>
+        <h3 id="sheetT">도움이<br><em>필요하신가요?</em></h3>
+        <a class="main" href="https://andyoumc.com/search-wizard"><span><small>나에게 맞는</small>사회자 찾기</span><svg class="i"><use href="#i-right"/></svg></a>
+        <div class="ops">
+          <a href="https://pf.kakao.com/_fNJlxj" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>카톡 상담</a>
+          <a href="tel:1555-2431"><svg class="i"><use href="#i-phone"/></svg>고객센터</a>
+          <a href="https://andyoumc.com/hidden-benefit"><svg class="i"><use href="#i-gift"/></svg>제휴 혜택</a>
+          <a href="https://www.instagram.com/ANDYOU_MC/" target="_blank" rel="noopener"><svg class="i"><use href="#i-insta"/></svg>인스타그램</a>
+          <a href="https://www.youtube.com/channel/UCuQwqGuOGqUVFpeeNDWsGAg" target="_blank" rel="noopener"><svg class="i"><use href="#i-yt"/></svg>유튜브</a>
+        </div>
+      </div>
+    </div>
+
+    <nav class="bnav" aria-label="하단 메뉴">
+      <a href="#" aria-current="page"><svg><use href="#n-home"/></svg>홈</a>
+      <a href="https://andyoumc.com/search-wizard"><svg><use href="#n-search"/></svg>검색</a>
+      <a href="https://andyoumc.com/wishlist"><svg><use href="#n-heart"/></svg>찜</a>
+      <a href="https://andyoumc.com/my-page"><svg><use href="#n-user"/></svg>마이페이지</a>
+    </nav>
   </div>
 </div>
 
-<!-- Hero: 카테고리 + 검색 -->
-<section class="hero" aria-labelledby="heroTitle">
-  <div class="wrap">
-    <h1 id="heroTitle" class="vis">결혼식 <em>사회자 · 축가 · 뮤지컬웨딩</em>은 앤유</h1>
-
-    <div class="cats" role="tablist" aria-label="상품 카테고리">
-      <button class="cat" role="tab" aria-selected="true" data-prod="사회자"><span class="ic c1"><svg class="i"><use href="#i-mic"/></svg></span>사회자</button>
-      <button class="cat" role="tab" aria-selected="false" data-prod="축가"><span class="ic c2"><svg class="i"><use href="#i-music"/></svg></span>축가</button>
-      <button class="cat" role="tab" aria-selected="false" data-prod="뮤지컬웨딩"><span class="ic c3"><svg class="i"><use href="#i-star"/></svg></span>뮤지컬웨딩</button>
-      <button class="cat" role="tab" aria-selected="false" data-prod="축무"><span class="ic c4"><svg class="i"><use href="#i-dance"/></svg></span>축무</button>
-      <a class="cat" href="#price"><span class="ic c5"><svg class="i"><use href="#i-won"/></svg></span>가격</a>
-    </div>
-
-    <form class="search" id="quick" role="search" aria-label="빠른 예약 상담">
-      <label class="sf"><svg class="i"><use href="#i-pin"/></svg><span class="sr-only">예식장</span><input id="qPlace" placeholder="예식장 · 웨딩홀 이름" autocomplete="off"></label>
-      <div class="sf-row">
-        <label class="sf"><svg class="i"><use href="#i-cal"/></svg><span class="sr-only">예식 날짜</span><input id="qDate" type="date"></label>
-        <label class="sf"><svg class="i"><use href="#i-box"/></svg><span class="sr-only">상품</span>
-          <select id="qProd"><option>사회자</option><option>축가</option><option>뮤지컬웨딩</option><option>축무</option><option>기타</option></select>
-          <svg class="i chev" style="width:16px;height:16px"><use href="#i-down"/></svg></label>
-      </div>
-      <button class="s-btn" type="submit">상담 신청하기</button>
-      <p class="s-hint">입력한 내용은 아래 예약 문의서에 자동으로 채워져요 · <a href="tel:010-8810-0485">전화 상담</a></p>
-    </form>
-  </div>
-</section>
-
-<main id="main">
-  <div class="wrap">
-
-    <!-- 이벤트 -->
-    <section class="sec" aria-labelledby="evTitle">
-      <div class="sh"><h2 id="evTitle">이벤트 · 소식</h2><a class="more" href="https://www.instagram.com/ANDYOU_MC/" target="_blank" rel="noopener">더보기<svg class="i"><use href="#i-right"/></svg></a></div>
-      <div class="car-wrap" data-car data-auto="5000">
-        <button class="nav-btn prev" aria-label="이전"><svg class="i"><use href="#i-left"/></svg></button>
-        <div class="car" tabindex="0" aria-label="이벤트 목록">
-          <a class="ev" href="https://wedding-andyou.com/bbs/board.php?bo_table=mc"><div><small>매년 2,000쌍 이상 예식 진행</small><strong>30여명의 사회자와
-맞춤 결혼식</strong></div><img loading="lazy" alt="" src="https://wedding-andyou.com/data/file/banner_main/3553081731_kT8NfjLX_da7561f7e3d2f36c62d452e124f51d1e58edab72.jpg"></a>
-          <a class="ev" href="https://wedding-andyou.com/doc/sub2_1.php"><div><small>신랑신부님이 주인공</small><strong>한 편의 영화 같은
-뮤지컬웨딩</strong></div><img loading="lazy" alt="" src="https://wedding-andyou.com/data/file/banner_main/3553081731_bFlrzitR_b960d8baa3ba7a8864a9ee44ccf00a47506c4530.jpg"></a>
-          <a class="ev" href="#price"><div><small>사회 + 축가 결합 시</small><strong>결합상품
-추가 할인 적용</strong></div><img loading="lazy" alt="" src="https://wedding-andyou.com/data/file/banner_main/3553081731_ynqZ8p46_f698af6c51bb77c812022cb330b14f241e26f1b7.jpg"></a>
-          <a class="ev" href="https://wedding-andyou.com/doc/themay.php"><div><small>THE MAY 예식 고객이라면</small><strong>THE MAY 전속
-앤유 서비스</strong></div><img loading="lazy" alt="" src="https://wedding-andyou.com/data/file/banner_main/3553081731_Kpw0nJhr_3d910946d012ba1bb0add0aed891b39c5f799820.jpg"></a>
-          <a class="ev" href="https://www.youtube.com/channel/UCuQwqGuOGqUVFpeeNDWsGAg" target="_blank" rel="noopener"><div><small>실제 예식 현장 그대로</small><strong>사회자 진행 영상
-유튜브에서 보기</strong></div><img loading="lazy" alt="" src="https://wedding-andyou.com/data/file/banner_main/3553081731_9EJzh4OH_e460346cc8e566d37d91f3cf8ba17177982210cf.png"></a>
-        </div>
-        <button class="nav-btn next" aria-label="다음"><svg class="i"><use href="#i-right"/></svg></button>
-        <div class="dots" role="group" aria-label="이벤트 페이지"></div>
-      </div>
-    </section>
-
-    <!-- 서비스 둘러보기 (인기 여행지) -->
-    <section class="sec" id="services" aria-labelledby="svTitle">
-      <div class="sh"><h2 id="svTitle">서비스 둘러보기</h2></div>
-      <div class="car-wrap" data-car>
-        <button class="nav-btn prev" aria-label="이전"><svg class="i"><use href="#i-left"/></svg></button>
-        <div class="car">
-          <a class="tile" href="https://wedding-andyou.com/bbs/board.php?bo_table=mc"><img loading="lazy" alt="" src="https://wedding-andyou.com/image/main/index_2_bg.jpg"><span>사회자</span></a>
-          <a class="tile" href="https://wedding-andyou.com/bbs/board.php?bo_table=singer"><img loading="lazy" alt="" src="https://wedding-andyou.com/image/index_singer_bg.jpg"><span>축가</span></a>
-          <a class="tile" href="https://wedding-andyou.com/doc/sub2_1.php"><img loading="lazy" alt="" src="https://wedding-andyou.com/image/index3_bg.jpg"><span>뮤지컬웨딩</span></a>
-          <a class="tile" href="https://wedding-andyou.com/doc/themay.php"><img loading="lazy" alt="" src="https://wedding-andyou.com/image/index7_bg.jpg?v=240208"><span>THE MAY 전속</span></a>
-          <a class="tile" href="https://wedding-andyou.com/doc/sub5_1.php"><img loading="lazy" alt="" src="https://wedding-andyou.com/image/main/index8_bg.jpg"><span>단가표</span></a>
-          <a class="tile" href="https://wedding-andyou.com/doc/sub4_1.php"><img loading="lazy" alt="" src="https://wedding-andyou.com/image/main/indexn_bg.jpg"><span>약관 안내</span></a>
-        </div>
-        <button class="nav-btn next" aria-label="다음"><svg class="i"><use href="#i-right"/></svg></button>
-      </div>
-      <ul class="perks" aria-label="앤유 사회 서비스 포함 사항">
-        <li class="perk"><b>2,000+</b><span>매년 진행하는<br>예식 수</span></li>
-        <li class="perk"><b>30+</b><span>함께하는<br>전문 사회자</span></li>
-        <li class="perk"><b>200+</b><span>혼인서약서·축사<br>샘플 제공</span></li>
-        <li class="perk"><b>BGM</b><span>화촉점화~행진<br>BGM·MR 제공</span></li>
-        <li class="perk"><b>맞춤</b><span>예식장별 식순<br>구성·파일 전송</span></li>
-        <li class="perk"><b>할인</b><span>결합상품<br>추가 할인</span></li>
-      </ul>
-    </section>
-
-    <!-- 인기 사회자 (인기 추천 숙소) -->
-    <section class="sec" id="mc" aria-labelledby="mcTitle">
-      <div class="sh"><div><h2 id="mcTitle">앤유 사회자</h2><p>마음에 드는 사회자를 찜하고 바로 문의해 보세요</p></div><a class="more" href="https://wedding-andyou.com/bbs/board.php?bo_table=mc">전체보기<svg class="i"><use href="#i-right"/></svg></a></div>
-      <div class="chips" role="group" aria-label="사회자 필터">
-        <button class="chip" aria-pressed="true" data-f="all">전체</button>
-        <button class="chip" aria-pressed="false" data-f="f">여성 사회자</button>
-        <button class="chip" aria-pressed="false" data-f="m">남성 사회자</button>
-        <button class="chip" aria-pressed="false" data-f="dj">대전 지역</button>
-        <button class="chip" aria-pressed="false" data-f="like">찜한 사회자</button>
-      </div>
-      <div class="car-wrap" data-car>
-        <button class="nav-btn prev" aria-label="이전"><svg class="i"><use href="#i-left"/></svg></button>
-        <div class="car" id="mcList" aria-live="polite"></div>
-        <button class="nav-btn next" aria-label="다음"><svg class="i"><use href="#i-right"/></svg></button>
-      </div>
-    </section>
-
-    <!-- 가격 (오늘 체크인 특가) -->
-    <section class="sec" id="price" aria-labelledby="prTitle">
-      <div class="sh"><div><h2 id="prTitle">2026 가격 안내</h2><p>2026 ANDYOU 단가표 기준 · 세부 구성은 상담 시 안내해 드려요</p></div><a class="more" href="https://wedding-andyou.com/doc/sub5_1.php">단가표 전체<svg class="i"><use href="#i-right"/></svg></a></div>
-      <div class="chips" role="group" aria-label="가격 분류">
-        <button class="chip" aria-pressed="true" data-p="all">전체</button>
-        <button class="chip" aria-pressed="false" data-p="mc">예식 진행</button>
-        <button class="chip" aria-pressed="false" data-p="set">결합상품</button>
-        <button class="chip" aria-pressed="false" data-p="mu">뮤지컬 패키지</button>
-        <button class="chip" aria-pressed="false" data-p="etc">축가 · 축무 · 연주</button>
-      </div>
-      <div class="car-wrap" data-car>
-        <button class="nav-btn prev" aria-label="이전"><svg class="i"><use href="#i-left"/></svg></button>
-        <div class="car" id="priceList"></div>
-        <button class="nav-btn next" aria-label="다음"><svg class="i"><use href="#i-right"/></svg></button>
-      </div>
-      <p class="note">* 결합상품 할인율은 남성 사회자(300,000원) 기준 개별 상품 합계 대비 금액입니다.<br>* 김동건·봉준일 사회자 지정 시 50,000원 추가 · 왕의지팡이, 비밀의 정원 20,000원 추가 · 장혜라 식스센스 DJ 섭외비용 500,000원<br>* 출장비: 김제·익산·완주 20,000원 / 군산·정읍·임실 30,000원 / 부안·남원·고창·순창·무주·장수 40,000원 / 광주·대전 50,000원 · 기타 지역 별도 문의</p>
-    </section>
-
-    <!-- 안내 -->
-    <section class="sec" id="notice" aria-labelledby="ntTitle">
-      <div class="sh"><h2 id="ntTitle">이용 안내</h2></div>
-      <ul class="list">
-        <li><a href="https://wedding-andyou.com/doc/sub4_1.php"><img loading="lazy" alt="" src="https://wedding-andyou.com/image/main/indexn_bg.jpg"><div><b>ANDYOU 약관 안내</b><span>앤유 이용 약관을 확인해 주세요</span></div><svg class="i"><use href="#i-right"/></svg></a></li>
-        <li><a href="https://wedding-andyou.com/doc/themay.php"><img loading="lazy" alt="" src="https://wedding-andyou.com/image/index7_bg.jpg?v=240208"><div><b>THE MAY 전속</b><span>THE MAY에서 진행하는 신랑신부님은 앤유의 서비스를 받아보실 수 있습니다</span></div><svg class="i"><use href="#i-right"/></svg></a></li>
-      </ul>
-    </section>
-
-    <!-- 예약 문의 -->
-    <section class="sec" id="reserve" aria-labelledby="rsTitle">
-      <div class="rsv-box">
-        <div class="rsv-grid">
-          <div class="rsv-aside">
-            <h2 id="rsTitle" class="sr-only">예약 문의</h2>
-            <h3>소중한 순간,<br>앤유가 함께할게요</h3>
-            <p>문의를 남겨주시면 빠르고 따뜻하게 연락드리겠습니다.</p>
-            <a class="tel" href="tel:010-8810-0485"><svg class="i"><use href="#i-phone"/></svg>010-8810-0485</a>
-            <ul>
-              <li><svg class="i"><use href="#i-check"/></svg>희망 사회자는 3순위까지 선택할 수 있어요 (선택)</li>
-              <li><svg class="i"><use href="#i-check"/></svg>결합상품 신청 시 추가 할인이 적용돼요</li>
-              <li><svg class="i"><use href="#i-check"/></svg>부번호 010-2376-4547</li>
-            </ul>
-          </div>
-
-          <div>
-            <!-- 데모: 실제 적용 시 기존 문의 게시판(/bbs/write.php?bo_table=inquiry)으로 전송 -->
-            <form class="rsv" id="rsv" novalidate>
-              <fieldset>
-                <legend><span class="n">1</span>신랑 · 신부 정보</legend>
-                <div class="f2 stack">
-                  <div class="fld"><label for="gName">신랑 성함<span class="req">*</span></label><input id="gName" name="gName" autocomplete="off" required><p class="msg">신랑 성함을 입력해 주세요</p></div>
-                  <div class="fld"><label for="gTel">신랑 연락처<span class="req">*</span></label><input id="gTel" name="gTel" type="tel" inputmode="numeric" placeholder="010-0000-0000" maxlength="13" required data-tel><p class="msg">연락처를 정확히 입력해 주세요</p></div>
-                  <div class="fld"><label for="bName">신부 성함<span class="req">*</span></label><input id="bName" name="bName" autocomplete="off" required><p class="msg">신부 성함을 입력해 주세요</p></div>
-                  <div class="fld"><label for="bTel">신부 연락처<span class="req">*</span></label><input id="bTel" name="bTel" type="tel" inputmode="numeric" placeholder="010-0000-0000" maxlength="13" required data-tel><p class="msg">연락처를 정확히 입력해 주세요</p></div>
-                </div>
-                <p class="lbl mt">연락받으실 번호</p>
-                <div class="opts" role="radiogroup" aria-label="연락받으실 번호">
-                  <label class="opt"><input type="radio" name="who" value="신랑" checked><span>신랑 번호로 연락</span></label>
-                  <label class="opt"><input type="radio" name="who" value="신부"><span>신부 번호로 연락</span></label>
-                </div>
-              </fieldset>
-
-              <fieldset>
-                <legend><span class="n">2</span>예식 정보</legend>
-                <div class="f2 stack">
-                  <div class="fld"><label for="fDate">예식 날짜<span class="req">*</span></label><input id="fDate" name="date" type="date" required><p class="msg">예식 날짜를 선택해 주세요</p></div>
-                  <div class="fld"><label for="fPlace">예식장<span class="req">*</span></label><input id="fPlace" name="place" placeholder="예) OO웨딩홀" required><p class="msg">예식장을 입력해 주세요</p></div>
-                </div>
-              </fieldset>
-
-              <fieldset>
-                <legend><span class="n">3</span>신청 상품</legend>
-                <div class="opts" id="prods">
-                  <label class="opt"><input type="checkbox" name="prod" value="사회자" checked><span>사회자</span></label>
-                  <label class="opt"><input type="checkbox" name="prod" value="축가"><span>축가</span></label>
-                  <label class="opt"><input type="checkbox" name="prod" value="축무"><span>축무</span></label>
-                  <label class="opt"><input type="checkbox" name="prod" value="뮤지컬웨딩"><span>뮤지컬웨딩</span></label>
-                  <label class="opt"><input type="checkbox" name="prod" value="기타"><span>기타</span></label>
-                </div>
-                <div id="mcPick" class="mt">
-                  <p class="lbl">희망 사회자 <span style="font-weight:400;color:var(--sub)">(선택)</span></p>
-                  <div class="f3">
-                    <div class="fld"><label class="sr-only" for="mc1">1순위</label><select id="mc1" name="mc1"></select></div>
-                    <div class="fld"><label class="sr-only" for="mc2">2순위</label><select id="mc2" name="mc2"></select></div>
-                    <div class="fld"><label class="sr-only" for="mc3">3순위</label><select id="mc3" name="mc3"></select></div>
-                  </div>
-                  <p class="help">사회자 카드의 ‘이 사회자로 문의’를 누르면 자동으로 선택돼요</p>
-                </div>
-                <div class="fld mt"><label for="fMemo">기타 문의내용</label><textarea id="fMemo" name="memo" placeholder="예식 시간, 원하는 진행 스타일 등 자유롭게 남겨주세요"></textarea></div>
-              </fieldset>
-
-              <label class="agree"><input type="checkbox" id="agree"> <span>개인정보 수집 · 이용에 동의합니다 <span class="req">(필수)</span></span></label>
-              <details class="pv"><summary>내용 보기</summary><!-- 실제 개인정보처리방침 문구로 교체 필요 --><p>수집 항목: 신랑·신부 성함, 연락처, 예식 정보<br>이용 목적: 예약 상담 및 안내<br>보유 기간: 상담 완료 후 관련 법령에 따른 기간</p></details>
-              <p class="agree-err" id="agreeErr">개인정보 수집 · 이용에 동의해 주세요</p>
-
-              <button class="submit" type="submit">문의 접수하기</button>
-            </form>
-
-            <div class="done" id="done" role="status" tabindex="-1">
-              <div class="ok"><svg class="i"><use href="#i-check"/></svg></div>
-              <h3>문의가 접수되었어요</h3>
-              <p>확인 후 빠르게 연락드릴게요. 급한 문의는 010-8810-0485로 전화 주세요.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-  </div>
-</main>
-
-<!-- Footer -->
-<footer>
-  <div class="wrap">
-    <div class="ft-top">
-      <div class="ft-cs">
-        <h4>고객센터</h4>
-        <p>예약 · 상담 문의</p>
-        <div class="pill-row">
-          <a class="pill" href="tel:010-8810-0485"><svg class="i"><use href="#i-phone"/></svg>010-8810-0485</a>
-          <a class="pill" href="http://pf.kakao.com/_fNJlxj" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>카카오톡 상담</a>
-        </div>
-      </div>
-      <div class="ft-col"><h4>서비스</h4><a href="https://wedding-andyou.com/bbs/board.php?bo_table=mc">사회자</a><a href="https://wedding-andyou.com/bbs/board.php?bo_table=singer">축가</a><a href="https://wedding-andyou.com/doc/sub2_1.php">뮤지컬웨딩</a><a href="https://wedding-andyou.com/doc/sub5_1.php">가격 안내</a></div>
-      <div class="ft-col"><h4>안내</h4><a href="https://wedding-andyou.com/doc/sub4_1.php">약관 안내</a><a href="https://wedding-andyou.com/doc/themay.php">THE MAY 전속</a><a href="#reserve">예약 문의</a></div>
-      <div class="ft-col"><h4>SNS</h4><a href="https://www.instagram.com/ANDYOU_MC/" target="_blank" rel="noopener">인스타그램</a><a href="https://www.youtube.com/channel/UCuQwqGuOGqUVFpeeNDWsGAg" target="_blank" rel="noopener">유튜브</a><a href="https://blog.naver.com/nu0486/" target="_blank" rel="noopener">네이버 블로그</a></div>
-    </div>
-    <div class="biz">
-      <b>앤유 ANDYOU</b>
-      대표자명 : 김동건<i>|</i>주소 : 전라북도 전주시 덕진구 안덕원로 252, 대영빌딩 5층<br>
-      고객센터 : 010-8810-0485(정) / 010-2376-4547(부)<i>|</i>이메일 : nu0486@naver.com<br>
-      COPYRIGHT (C) 2021 ANDYOU. All Rights Reserved.
-    </div>
-  </div>
-</footer>
-
-<nav class="mbar" id="mbar" aria-label="빠른 상담">
-  <a class="sq" href="tel:010-8810-0485"><svg class="i"><use href="#i-phone"/></svg>전화</a>
-  <a class="sq" href="http://pf.kakao.com/_fNJlxj" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>카톡</a>
-  <a class="go" href="#reserve">예약 문의하기</a>
-</nav>
-<button class="top" id="top" aria-label="맨 위로"><svg class="i"><use href="#i-up"/></svg></button>
-
 <script>
 (()=>{
-const $=(s,p=document)=>p.querySelector(s), $$=(s,p=document)=>[...p.querySelectorAll(s)];
+const A='https://andyoumc.com', U=id=>`${A}/backend-api/v1/upload/${id}/thumbnail`, F=id=>`${A}/backend-api/v1/upload/${id}/file`;
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const won=n=>n.toLocaleString('ko-KR')+'원';
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const icon=id=>`<svg class="i"><use href="#i-${id}"/></svg>`;
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
-/* ---------- Data ---------- */
-const MC_BASE='https://wedding-andyou.com/data/file/mc/';
-const MCS=[
- ['장혜라','f','24_copy2_76_3553081731_T8brqVsH_81669a1961b2156ab8e9ee7404ec3447f15b3939.jpg'],
- ['이지원','f','3553081731_Y8B1SM3Q_edd410a5fa059331e3adfc2b615ae3a6c41883d2.png'],
- ['고경민','f','3553081731_o0yJjRae_547a54ff3cafcdf19b8abb576ca9f8dc9eb73681.png'],
- ['정연우','f','3553081731_WouOvCEN_4625b6e3e24aab6c62a0224246b7c05a9020acea.png'],
- ['김우진','f','3553081731_58ORYTwQ_872711de538a752710a55ddbbff0795265dc1413.jpg'],
- ['김나나','f','3553081731_QuRjdDg1_cfa469931093e27fbbe98c9abed075c5ffe274d9.png'],
- ['김윤주(대전)','f','23_copy2_75_3553081731_RQOVCIUA_c38a0a54612ea3df46046e8ecb37f5b93d314a7f.png'],
- ['정진영(대전)','f','3553081731_seB3NyLa_0b52c0eb00b497b8f11085a714a9ff783f5f8241.jpg'],
- ['배은지(대전)','f','3553081731_vdFTqkNh_f406925297aa61d391d821a948c8055ee01fd1e8.png'],
- ['김동건','m','3553081731_4Y0z8Kcj_0fbe4c0ec56bd2c251056efdba5c4901e636d32c.jpg'],
- ['봉준일','m','3553081731_Js8hBZVe_d06d3b4cb46fc78110f43d7cce612ade5c912b5c.png'],
- ['이지훈','m','3553081731_QD2vTq0t_a364e47bdfb54c6be503376164e1a8457bf4c04c.jpg'],
- ['이청원','m','3553081731_uWj0bOKY_6980c35a4fc3a8a4f9af9761e786703d0d542a5e.jpg'],
- ['유영일','m','3553081731_PcWfaZVB_8d1435bd464c1af6d9aa81a786681e7118c3f849.png'],
- ['김민서','m','3553081731_uDILMCgV_9f481b57a67e5af7f79e470cdc3ea0b5fa878e3b.jpg'],
- ['김찬희','m','3553081731_ituwLrHf_45183cab1f7edf171f843c6b42db391a5e4456d5.png'],
- ['서인성','m','3553081731_sW1IqHhS_fb9c10249aa2eb6067d119911c4917b7cc7e8a90.png'],
- ['박지용','m','3553081731_phWZiOXG_b2bd11a57feed3d016a78a93333888faeea7fa64.png'],
- ['오경훈','m','3553081731_UJQCpEsM_8a9bd72fd94a560e354241586e0824854cdb2001.png'],
- ['이 솔','m','3553081731_qurkjnxP_9fa5d0a3fc8b96e3ae20f6ff69caf5edf0b0584a.png'],
- ['박선우','m','3553081731_U67edFiR_8cc156368cdbfcaa11587a0c8e8b0e9f8f32c4e2.jpg'],
- ['박지석','m','3553081731_0FEtnQ1Y_486186a8cbff1ac4321bd19e6b0ee792309cbb6a.png'],
- ['조민근','m','3553081731_S1DAI74G_0dd5ffafd61ea448f1337b5568197aa915fa6c09.png'],
- ['정지호','m','3553081731_DmYZapdf_44b07a1cac1f0145949653c4e7cd55c6fe396ed7.png'],
- ['박철민','m','3553081731_PksDKCc0_c021a914ac0b8aa8470f11135d1b2df0bc483d74.jpg'],
- ['윤은찬','m','3553081731_hrUy0pKz_f38fd25446b4196af47169552b02872bfbefcabc.png'],
- ['이성현','m','3553081731_jDVaEzpZ_70ebdcd3f03f7db279e801eed3ea6c9f2b82be7c.jpeg'],
- ['송민건','m','3553081731_1nW4eOq3_78f3d05150b3268fe25e4fb3c723b7a844d9db2e.png'],
- ['이성찬(대전)','m','3553081731_szmY6u9T_8e21b6cbe7feafb78b794f87f20cd6a3f487327a.png'],
- ['주영복(대전)','m','3553081731_KjJFEvoL_a7d2892fc61ed937890947dff4fe6723c6beb6a6.png'],
- ['최대현(대전)','m','3553081731_eOwQ4vGu_b0a90cdd156dc6828a6eedb538d14cd2af149be4.png'],
- ['김태운','m','3553081731_9qjCRl1o_6607519a1cf2e0827dcba8a26fd187eb0bc86b6d.jpg'],
- ['김광집','m','3695966412_GntspmMq_b0f774fec87e51e33d686c69b1bf5c4f90c6fa8b.jpg'],
- ['강승현','m','3553081731_LB9M4uFC_ec54f399b9e2e3365a57c39948a53a79d2f3d884.jpg'],
- ['강한결(대전)','m','3553081731_HQk1aOiY_6d0038a36fa4e10681a03af459d96b7b028ec51e.png'],
- ['박서준','m','3553081731_UYvnzgOF_e075430827fa7f5d3369e1ab10d350eff4cfdae1.jpg'],
- ['최준호','m','3553081731_aLBPnRSf_827ae6909e9b96fbc48d9aed71c80d5d8e5d687c.jpg']
-].map(([raw,g,img])=>({raw,name:raw.replace(/\(.*\)/,''),g,dj:/대전/.test(raw),img:MC_BASE+img}));
-
-// 기존 문의 폼의 희망 사회자 목록
-const FORM_MC={f:['고경민','김나나','김우진','김윤주','배은지','이지원','장혜라','정연우','정진영'],
- m:['강승현','강한결','김광집','김동건','김민서','김찬희','김준서','김태운','박서준','박선우','박지석','박지용','박철민','봉준일','서인성','송민건','오경훈','유영일','윤은찬','이성찬','이성현','이 솔','이지훈','이청원','정지호','조민근','최준호','최대현']};
-
-const IMG={mc:'https://wedding-andyou.com/image/main/index_2_bg.jpg',sg:'https://wedding-andyou.com/image/index_singer_bg.jpg',mu:'https://wedding-andyou.com/image/index3_bg.jpg',cl:'https://wedding-andyou.com/image/main/index8_bg.jpg',dn:'https://wedding-andyou.com/image/index7_bg.jpg?v=240208'};
-// 2026 ANDYOU 단가표 기준
-const PRICES=[
- {c:'mc',  img:IMG.mc, meta:'예식 진행', name:'결혼식 사회 (남성)', desc:'혼인서약서·축사 등 200여가지 샘플, BGM·MR 제공', p:300000, tag:'BEST'},
- {c:'mc',  img:IMG.mc, meta:'예식 진행', name:'결혼식 사회 (여성)', desc:'예식장별 맞춤 식순 구성 및 파일 전송', p:400000},
- {c:'set', img:IMG.sg, meta:'앤유 결합상품', name:'결혼식 사회 + 축가', desc:'[예식 진행] 상품과 동일한 혜택 제공', p:420000, was:450000, tag:'추천'},
- {c:'set', img:IMG.mu, meta:'앤유 결합상품', name:'사회 + 세미뮤지컬 (2곡)', desc:'패키지 상품 추가 할인 적용', p:800000, was:850000},
- {c:'set', img:IMG.mu, meta:'앤유 결합상품', name:'사회 + 세미뮤지컬 (3곡)', desc:'패키지 상품 추가 할인 적용', p:900000, was:950000},
- {c:'mu',  img:IMG.mu, meta:'뮤지컬 · 사회자 미포함', name:'뮤지컬 축가 (1인)', desc:'레파토리 제공 및 원하는 뮤지컬 곡 가능', p:300000},
- {c:'mu',  img:IMG.mu, meta:'뮤지컬 · 사회자 미포함', name:'세미 뮤지컬 웨딩 (2인, 2곡)', desc:'오프닝공연, 신랑·신부입장, 축가, 행진 중 선택', p:550000},
- {c:'mu',  img:IMG.mu, meta:'뮤지컬 · 사회자 미포함', name:'세미 뮤지컬 웨딩 (2인, 3곡)', desc:'오프닝공연, 신랑·신부입장, 축가, 행진 중 선택', p:650000},
- {c:'mu',  img:IMG.mu, meta:'뮤지컬 · 사회자 포함', name:'뮤지컬 웨딩 (2인, 5곡)', desc:'원하는 구성 선택, 레파토리 제공', p:1000000},
- {c:'mu',  img:IMG.mu, meta:'뮤지컬 · 사회자 포함', name:'뮤지컬 웨딩 (4인, 5곡)', desc:'원하는 구성 선택, 레파토리 제공', p:1600000},
- {c:'mu',  img:IMG.mu, meta:'뮤지컬 · 사회자 포함', name:'팝페라 웨딩 (4인, 5곡)', desc:'원하는 구성 선택, 레파토리 제공', p:1600000},
- {c:'etc', img:IMG.sg, meta:'축가', name:'본식 축가 (1인, 1곡)', desc:'곡 선택 가능 및 기존 축가 순서 진행', p:150000},
- {c:'etc', img:IMG.dn, meta:'축무 (댄스)', name:'맞춤형 웨딩 축무 (2인)', desc:'원하는 곡 진행(remix 포함), 연습영상 제공', p:350000},
- {c:'etc', img:IMG.cl, meta:'클래식 연주', name:'클래식 3중주', desc:'피아노·바이올린·첼로, 5가지 구성', p:600000}
+/* ---------- 데이터 (andyoumc.com 앱 홈 기준) ---------- */
+const BANNERS=[
+ ['50272006-efdf-4bcf-9d6a-17b1e767f054','2026 블로그 왕을 찾아라'],
+ ['6caa9b81-0a27-431a-9229-d000198f169b','앤유 후기 쓰고 기프티콘 선물받자!!!'],
+ ['678cc5e7-5236-47e8-8dcc-2312a8e0b9ad','전자랜드 서신점과 함께 하는 앤유 제휴이벤트'],
+ ['1586c7ec-a1e7-4296-8699-34611a84cfb4','포토부스 제휴이벤트'],
+ ['595308d1-b3c6-47b4-b0e1-f34bc20dfea0','앤유를 소개합니다'],
+ ['1697c315-00f2-4ac5-8d0a-37ba13118849','앤유앱은 이렇게 이용하세요']
 ];
-const won=n=>n.toLocaleString('ko-KR');
+const MENU=[['host','사회자','/mc'],['song','축가','/category/song'],['hidden','제휴 혜택','/hidden-benefit'],['musical','뮤지컬웨딩','/category/musical'],['review','후기','/reviews'],
+ ['dance','댄스','/category/dance'],['play','연주','/category/play'],['firstbirthday','돌잔치','/category/firstbirthday'],['inquiry','행사문의','/corporate-event'],['news','앤유소식','/news']];
+const BENEFITS=[
+ ['3527266d-a815-459b-b28c-97bbc4a05152','3e34604a-7f3a-472b-8219-9bce7ede2dd4','가전','전자랜드 서신점','가전은 전자랜드에서'],
+ ['72cb71d6-0dd3-4872-bd23-bc00f4676b49','1adb26c9-b107-4aa1-85df-9f3929092ae1','스냅','마크갤러리','오늘의 특별한 기록'],
+ ['3dd72797-1f31-4a2e-b179-18ca302b4a28','568280e8-21d2-47ee-9542-ee8415f65067','포토부스','언커먼데이','우리만의 포토부스'],
+ ['9dd50449-1a59-4a35-ad02-46547aeff2bd','d5895c17-41df-48b0-a50d-761cbfcf0474','영상DVD','나나 필름','그날의 생생한 기록'],
+ ['a72a7d24-88be-4f54-a3e3-49b632b35d21','465ebfc0-7506-41d2-889a-52336ee290d8','스냅','스튜디오 숲(studio soopp)','순간을 담는 사진'],
+ ['bfd6494e-cf14-4e30-9ee5-c399fdcc8ffe','7c0f7351-a84b-4ece-a41d-e3a6f1c9be1d','뷰티','눈결 스튜디오','눈매를 더 아름답게'],
+ ['a77eefc4-da54-4f0a-b2e6-1821bf608ba0','811e0ccd-6041-47b2-95ec-57715c1f95ee','영상DVD','k.cinema','영화처럼 간직할 날'],
+ ['ad19bb99-2529-47c7-a9a5-3774efd692c4','539560d3-56a7-4d40-b8c5-c5cba4eed10e','부동산','부자부동산 공인중개사','우리만의 보금자리'],
+ ['2ea2295c-a6e5-40d6-90ce-3b7c7ec40e84','489e71a6-55a4-4527-b544-00501a34192c','스냅','시선에 닿다','우리의 빛나는 순간'],
+ ['3be0ab12-f56d-4d54-ac43-10e21150f390','935df74f-b796-416b-aad5-1f743d800879','스냅','용쌤 스냅','그날의 아름다운 기억'],
+ ['3313e1f0-bce5-47e2-a9f3-9b008d225b9d','077a79d2-6934-4c19-aa70-d42e4635e013','스냅','노마드 스냅','찰나를 영원하게'],
+ ['f9f0af07-5e6a-496f-bdef-058271d531f3','3c66b630-3d60-4cad-baa5-8b91465dca76','스냅','우성민 포토그래퍼','설렘을 담은 스냅'],
+ ['fbd17350-2378-4786-bd0a-4c7eb33d5a16','3513f299-9c6f-499a-afd7-b0d154268609','스냅','쓰리나인 스냅','아름다움을 기록하다']
+];
+// [id, img, name, tags, 정가, 할인가]
+const RANK=[
+ ['aebef5df-e586-4810-bf78-5a4e315d88a0','50c0d1c7-2567-4632-a0eb-bc3d84f05d5c','김동건',['남성','축가가능','차분한 톤'],350000],
+ ['554cc6dc-b4d1-464b-86d5-c44038d6ff41','85ce5cef-b520-4900-85f1-424313feb8fe','봉준일',['센스','축가가능','영어'],350000],
+ ['41b132b6-85ba-4657-a7ed-f4d6e930c02b','f8bcec71-237f-4137-a3ab-04b4c11286a6','이청원',['남성','차분한 톤','센스'],330000],
+ ['def2b9ba-7ab1-4c6c-a37d-da5daf7975a8','057f7b67-d80f-4a9c-adec-8948c1b09937','김민서',['남성','차분한 톤','센스'],330000,300000],
+ ['5482f368-1bfd-4a1c-8041-9d81eca25d61','4f1c9e65-a8e0-44ed-b23c-bd3fa568ce3d','이지원',['차분한 톤','여성','센스'],400000]
+];
+const PROMO=[
+ ['2ab807e4-4de9-4b04-8600-83c8c51c4407','e252d252-f20f-4753-b799-f02ca09d75c4','조민근',['남성','차분한 톤','센스'],330000,300000],
+ ['35df8f0c-87c1-4076-8b65-d77c27e338eb','dbbf7a6a-9fa3-41be-a2f4-8262b7f88f9c','이 솔',['센스','남성','차분한 톤'],330000,290000],
+ ['d45e6602-10aa-4969-bd38-7d1e81065194','7de0e147-6605-491b-9c51-fcfcd46c043c','박지석',['차분한 톤','남성','따뜻한 톤'],330000,290000],
+ ['6b5ef9bc-32e7-4e2a-b911-ea6946565f80','8fba16ef-b72f-4028-993e-55aea2a87a95','송민건',['영어','차분한 톤','남성'],330000,300000],
+ ['74c52482-3488-464f-ad0d-8a687b27c1dc','6f2b8657-6afa-49da-a1cd-0215b96b141e','최준호',['남성','차분한 톤','센스'],330000,300000],
+ ['c805df3d-2240-4882-8afd-3efc920a2dbc','be7f2d61-29f0-4405-99de-6a366bbb1bbc','김태운',['영어','센스','남성'],330000,280000],
+ ['107c6489-f189-4536-bcd1-9137775b983d','3a2aa570-0823-41b1-82d5-011b2d223081','이성현',['차분한 톤','축가가능','남성'],330000,290000],
+ ['84067a89-07d1-49e5-b443-b7cbd1230838','ba37bb75-3f30-498a-ad4c-48f0c321a874','윤은찬',['남성','차분한 톤','센스'],330000,300000],
+ ['25ec2eac-4ec1-40a9-99ef-38e31f1f8003','64a76a16-ed98-4395-887c-6df94f414587','박철민',['남성','축가가능','차분한 톤'],330000,300000],
+ ['d7c420b4-18f2-4f87-abf2-4547b0fefb09','0e9a6210-f0d7-425d-ba01-3c0003a00ab0','정지호',['남성','차분한 톤','센스'],330000,300000]
+];
+const SONG=[
+ ['f5425bef-6073-42c6-93f6-39369a5b19fc','3b92cb2b-440c-4004-af20-071bffb6dabe','이총원'],
+ ['9aed40ea-ee4a-4b81-b2eb-41a3356c9604','45abfde6-8010-451d-a049-5be4924fe9c1','정범필'],
+ ['1ba38832-19c6-4657-a570-bad7617ec7e6','559d3d61-2506-4239-8926-4f195c0346d7','김민서'],
+ ['3346b37c-efa8-48fc-97ce-0e47366b1bde','73ac0c59-8ccd-4592-96ca-58c9e7eb25da','임민형'],
+ ['9af928d5-5923-40ea-a42f-07c73b656693','a1cce3e3-2ca3-42c5-8b5a-2ab5a2de9319','박철민'],
+ ['63fa66b0-a08b-4dc2-b95d-63ba8ac3eccb','efc0a738-e98c-4fe4-a615-54e49e64ffe3','김진수'],
+ ['ed4c43f9-08ee-406f-94c9-a1c9c03068fe','265ea03d-7709-4748-8c44-bd6f08101abe','박형주'],
+ ['d78ad84d-5de8-4fef-a3d0-19b37589d5e9','38ddc394-eedd-45b9-a99e-aeadd250c7f1','최가은'],
+ ['114724a1-d149-4e94-bbd3-6963d09c80ca','a5d4e06f-ab9c-4dbd-81c5-9956a72db457','조광표'],
+ ['d7464562-2a0c-4feb-9873-4da8be51f3da','c54a0d35-824d-4a2f-9b00-a2924ea03305','김현수'],
+ ['396efe10-226e-4b47-b9cf-5c7f2409a6de','5d1f8986-fa59-44cf-8ada-b1a48b86326b','손다연']
+].map(x=>[...x,150000]);
+const MUSICAL=[
+ ['b95ae264-ccf1-4a13-8849-780d6ebe31c0','da5a2d7a-5b1b-4fcc-895d-9a3d0dc07f4a','4인 뮤지컬웨딩',1600000],
+ ['5c3349e7-b7a2-49a6-a19e-1ab60a9a1d9b','30d0e6fb-52cd-46e3-84d4-78826756af01','2인 뮤지컬웨딩',1000000],
+ ['bb74c688-f125-48b2-9340-1264d78a238f','acbce6d4-9c47-4ccb-8980-56b7b275388a','세미 뮤지컬 2인',550000],
+ ['1b4aad73-8a91-4765-b984-6e6b6831eb61','d35b79fa-b8ab-4ba6-804d-55eacbfb5717','뮤지컬축가 1인',300000]
+];
+const PLAY=[
+ ['6e91d6b6-8a75-45b8-9c59-11d16ba57993','7c2a706a-728e-4c9b-b401-a9495c8b3c2b','현악 3중주',600000],
+ ['78adc633-8eac-4173-ae06-e95550146efb','0d989c70-d231-40be-93bc-dccae398859d','피아노 4중주',800000],
+ ['059edb80-7974-4a38-ac09-1e20552fd0c1','78fa24ca-f61e-483b-b2f4-90910a6487c1','피아노 3중주',600000],
+ ['b1cce8bc-eeb1-4629-b3e5-1b745b040cc8','46597c5b-0d25-4a66-8172-eef9afbb30de','피아노 축주(반주)',200000]
+];
+const DANCE=[
+ ['28fe667a-739c-4b92-96bb-a20f4abc4b27','6c0a561a-e6ee-4ad7-b1d7-dd5c1853268a','2인 댄스',350000],
+ ['ad143165-8f28-40a3-bca8-7c12ed8fa199','78e6dff1-2a13-4f8e-ad28-9ab03d801423','2인 댄스(신랑신부 함께)',350000]
+];
 
-/* ---------- Header ---------- */
-const hd=$('#hd'), top=$('#top'), mbar=$('#mbar');
-let lastY=0;
-addEventListener('scroll',()=>{
-  const y=scrollY;
-  hd.classList.toggle('scrolled',y>4);
-  top.classList.toggle('on',y>600);
-  // 폼 영역에서는 하단 바를 숨겨 입력 방해 방지
-  const r=$('#reserve').getBoundingClientRect();
-  mbar.classList.toggle('hide', r.top<innerHeight*.6 && r.bottom>0);
-  lastY=y;
-},{passive:true});
-top.onclick=()=>scrollTo({top:0,behavior:reduce?'auto':'smooth'});
+/* ---------- 찜 (이 기기에 저장) ---------- */
+const KEY='andyou_likes';
+const likes=new Set(JSON.parse(localStorage.getItem(KEY)||'[]'));
+const heart=(id,name,cls='')=>`<button class="heart ${cls}" data-like="${id}" aria-pressed="${likes.has(id)}" aria-label="${esc(name)} 찜하기"><svg class="i"><use href="#i-heart"/></svg></button>`;
+document.addEventListener('click',e=>{
+  const h=e.target.closest('[data-like]'); if(!h)return;
+  e.preventDefault(); e.stopPropagation();
+  const id=h.dataset.like; likes.has(id)?likes.delete(id):likes.add(id);
+  localStorage.setItem(KEY,JSON.stringify([...likes]));
+  $$(`[data-like="${id}"]`).forEach(b=>b.setAttribute('aria-pressed',likes.has(id)));
+},true);
 
-/* drawer */
-const drawer=$('#drawer'), menuBtn=$('#menuBtn');
-const setDrawer=open=>{drawer.classList.toggle('open',open);drawer.setAttribute('aria-hidden',!open);menuBtn.setAttribute('aria-expanded',open);document.body.style.overflow=open?'hidden':'';if(open)$('[data-close]',$('.panel',drawer)).focus();else menuBtn.focus();};
-menuBtn.onclick=()=>setDrawer(true);
-$$('[data-close]',drawer).forEach(el=>el.addEventListener('click',()=>setDrawer(false)));
-addEventListener('keydown',e=>{if(e.key==='Escape'&&drawer.classList.contains('open'))setDrawer(false)});
+const tags=t=>`<div class="tags">${t.map(x=>`<span>${x}</span>`).join('')}</div>`;
+const price=(p,s)=>s?`<div class="pr"><s>${won(p)}</s><em>${Math.round((1-s/p)*100)}%</em>${won(s)}</div>`:`<div class="pr">${won(p)}</div>`;
 
-/* ---------- Hero categories ---------- */
-const qProd=$('#qProd');
-$$('.cat[role=tab]').forEach(t=>t.addEventListener('click',()=>{
-  $$('.cat[role=tab]').forEach(x=>x.setAttribute('aria-selected','false'));
-  t.setAttribute('aria-selected','true'); qProd.value=t.dataset.prod;
-}));
-qProd.addEventListener('change',()=>$$('.cat[role=tab]').forEach(x=>x.setAttribute('aria-selected',String(x.dataset.prod===qProd.value))));
+/* ---------- 렌더 ---------- */
+$('#banTrack').innerHTML=BANNERS.map(([id,alt],i)=>`<a href="${A}/news" aria-label="${esc(alt)}"><img src="${F(id)}" alt="${esc(alt)}" ${i?'loading="lazy"':''}></a>`).join('');
+$('#grid10').innerHTML=MENU.map(([ic,t,h])=>`<a href="${A}${h}"><img src="${A}/icons/category/${ic}.svg" alt="">${t}</a>`).join('');
+$('#benefits').innerHTML=BENEFITS.map(([id,img,c,n,d])=>`<a class="bn" href="${A}/hidden-benefit/${id}"><div class="th"><img loading="lazy" src="${U(img)}" alt="${esc(n)}"></div><span class="cat">${c}</span><b>${esc(n)}</b><span>${d}</span></a>`).join('');
+const MEDAL=['gold','silver','bronze','bronze','bronze'];
+$('#rank').innerHTML=RANK.map(([id,img,n,t,p,s],i)=>`<li><a class="th" href="${A}/mc/${id}"><img loading="lazy" src="${U(img)}" alt="${n} 사회자"><span class="no">${i+1}위</span></a>
+  <div class="bd"><div class="top"><a class="nm" href="${A}/mc/${id}"><img src="${A}/icons/medal/${MEDAL[i]}.svg" alt="">${n}</a>${heart('mc-'+id,n)}</div>${tags(t)}${price(p,s)}</div></li>`).join('');
+$('#promo').innerHTML=PROMO.map(([id,img,n,t,p,s])=>`<a class="promo" href="${A}/mc/${id}"><div class="th"><img loading="lazy" src="${U(img)}" alt="${esc(n)} 사회자"></div><div class="bd"><b>${esc(n)}</b>${tags(t)}${price(p,s)}</div></a>`).join('');
+const card=(path,cls)=>([id,img,n,p])=>`<a class="ic ${cls}" href="${A}/category/${path}/${id}"><div class="th"><img loading="lazy" src="${U(img)}" alt="${esc(n)}">${heart(path+'-'+id,n,'on-img')}</div><b>${esc(n)}</b><div class="p">${won(p)}</div></a>`;
+$('#song').innerHTML=SONG.map(card('song','song')).join('');
+$('#musical').innerHTML=MUSICAL.map(card('musical','')).join('');
+$('#play').innerHTML=PLAY.map(card('play','')).join('');
+$('#dance').innerHTML=DANCE.map(card('dance','')).join('');
 
-const today=new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,10);
-$('#qDate').min=today; $('#fDate').min=today;
+/* ---------- 배너 슬라이드 ---------- */
+const track=$('#banTrack'), cnt=$('#banCnt'); let bi=0, bp=false;
+track.addEventListener('scroll',()=>{bi=Math.round(track.scrollLeft/track.clientWidth);cnt.textContent=`${bi+1}/${BANNERS.length}`},{passive:true});
+['pointerenter','focusin','touchstart'].forEach(e=>track.addEventListener(e,()=>bp=true,{passive:true}));
+['pointerleave','focusout'].forEach(e=>track.addEventListener(e,()=>bp=false));
+if(!reduce)setInterval(()=>{if(bp||document.hidden)return;bi=(bi+1)%BANNERS.length;track.scrollTo({left:bi*track.clientWidth,behavior:'smooth'})},4000);
 
-$('#quick').addEventListener('submit',e=>{
-  e.preventDefault();
-  $('#fPlace').value=$('#qPlace').value; $('#fDate').value=$('#qDate').value;
-  $$('#prods input').forEach(i=>i.checked=i.value===qProd.value);
-  syncMcPick();
-  $('#reserve').scrollIntoView({behavior:reduce?'auto':'smooth'});
-  setTimeout(()=>$('#gName').focus({preventScroll:true}),reduce?0:500);
-});
+/* ---------- LIVE 바 ---------- */
+const msgs=['지금까지 <b>16,806건</b>의 매칭이 이루어졌어요','방금 새로운 예약이 접수되었어요'];
+let mi=0; const lm=$('#liveMsg');
+if(!reduce)setInterval(()=>{lm.style.opacity=0;setTimeout(()=>{mi=(mi+1)%msgs.length;lm.innerHTML=msgs[mi];lm.style.opacity=1},300)},4000);
+$('#liveX').onclick=()=>{$('#live').hidden=true};
 
-/* ---------- Carousels ---------- */
-function initCar(w){
-  const car=$('.car',w), prev=$('.prev',w), next=$('.next',w), dots=$('.dots',w);
-  const step=()=>{const c=car.firstElementChild;return c?c.getBoundingClientRect().width+12:car.clientWidth};
-  const upd=()=>{
-    const max=car.scrollWidth-car.clientWidth-2;
-    if(prev)prev.disabled=car.scrollLeft<=2;
-    if(next)next.disabled=car.scrollLeft>=max;
-    if(dots){const i=Math.round(car.scrollLeft/step());$$('button',dots).forEach((d,k)=>d.setAttribute('aria-current',String(k===Math.min(i,dots.children.length-1))))}
-  };
-  prev&&(prev.onclick=()=>car.scrollBy({left:-car.clientWidth*.8,behavior:'smooth'}));
-  next&&(next.onclick=()=>car.scrollBy({left:car.clientWidth*.8,behavior:'smooth'}));
-  if(dots){
-    dots.innerHTML=''; [...car.children].forEach((_,i)=>{const b=document.createElement('button');b.setAttribute('aria-label',`${i+1}번째 이벤트`);b.onclick=()=>car.scrollTo({left:i*step(),behavior:'smooth'});dots.appendChild(b)});
-  }
-  car.addEventListener('scroll',()=>requestAnimationFrame(upd),{passive:true});
-  addEventListener('resize',upd); upd();
-  const ms=+w.dataset.auto;
-  if(ms&&!reduce){
-    let paused=false; ['mouseenter','focusin','touchstart'].forEach(e=>w.addEventListener(e,()=>paused=true,{passive:true}));
-    ['mouseleave','focusout'].forEach(e=>w.addEventListener(e,()=>paused=false));
-    setInterval(()=>{if(paused||document.hidden)return;const max=car.scrollWidth-car.clientWidth-2;car.scrollTo({left:car.scrollLeft>=max?0:car.scrollLeft+step(),behavior:'smooth'})},ms);
-  }
-  w._upd=upd;
-}
-$$('[data-car]').forEach(initCar);
-
-/* ---------- MC list ---------- */
-const LIKE_KEY='andyou_like_mc';
-let likes=new Set(JSON.parse(localStorage.getItem(LIKE_KEY)||'[]'));
-let mcFilter='all';
-const mcList=$('#mcList');
-function renderMC(){
-  const list=MCS.filter(m=>mcFilter==='all'||(mcFilter==='dj'?m.dj:mcFilter==='like'?likes.has(m.name):m.g===mcFilter));
-  mcList.innerHTML=list.length?list.map(m=>`
-    <article class="card">
-      <div class="thumb">
-        <img loading="lazy" src="${m.img}" alt="${m.name} 사회자">
-        <button class="heart" aria-pressed="${likes.has(m.name)}" aria-label="${m.name} 찜하기" data-like="${m.name}">${icon('heart')}</button>
-        <a class="tag" href="https://www.youtube.com/channel/UCuQwqGuOGqUVFpeeNDWsGAg" target="_blank" rel="noopener" aria-label="${m.name} 진행 영상 보기">${icon('play')}영상</a>
-      </div>
-      <p class="meta">${m.g==='f'?'여성':'남성'} 사회자${m.dj?' · 대전':''}</p>
-      <h3>${m.name}</h3>
-      <p class="desc">${m.g==='f'?'결혼식 사회 400,000원':'결혼식 사회 300,000원'}${['김동건','봉준일'].includes(m.name)?' + 지정비':''}</p>
-      <button class="cta" data-pick="${m.name}">이 사회자로 문의 ›</button>
-    </article>`).join(''):`<p class="empty">${mcFilter==='like'?'하트를 눌러 마음에 드는 사회자를 찜해 보세요':'해당하는 사회자가 없어요'}</p>`;
-  mcList.scrollLeft=0; mcList.closest('[data-car]')._upd?.();
-}
-$$('#mc .chip').forEach(c=>c.addEventListener('click',()=>{
-  $$('#mc .chip').forEach(x=>x.setAttribute('aria-pressed','false'));c.setAttribute('aria-pressed','true');mcFilter=c.dataset.f;renderMC();
-}));
-mcList.addEventListener('click',e=>{
-  const h=e.target.closest('[data-like]');
-  if(h){const n=h.dataset.like;likes.has(n)?likes.delete(n):likes.add(n);localStorage.setItem(LIKE_KEY,JSON.stringify([...likes]));h.setAttribute('aria-pressed',likes.has(n));if(mcFilter==='like')renderMC();return;}
-  const p=e.target.closest('[data-pick]');
-  if(p){pickMC(p.dataset.pick);}
-});
-renderMC();
-
-/* ---------- Price list ---------- */
-let pFilter='all';
-const priceList=$('#priceList');
-function renderPrice(){
-  priceList.innerHTML=PRICES.filter(x=>pFilter==='all'||x.c===pFilter).map(x=>{
-    const pct=x.was?Math.round((1-x.p/x.was)*100):0;
-    return `<a class="card pcard" href="#reserve" data-prodname="${x.name}">
-      <div class="thumb"><img loading="lazy" src="${x.img}" alt="">${x.tag?`<span class="tag">${x.tag}</span>`:''}</div>
-      <p class="meta">${x.meta}</p>
-      <h3>${x.name}</h3>
-      <p class="desc">${x.desc}</p>
-      <div class="price">${x.was?`<div class="was"><span class="pct">${pct}%</span><s>${won(x.was)}</s></div>`:''}<b>${won(x.p)}<small>원</small></b></div>
-    </a>`}).join('');
-  priceList.scrollLeft=0; priceList.closest('[data-car]')._upd?.();
-}
-$$('#price .chip').forEach(c=>c.addEventListener('click',()=>{
-  $$('#price .chip').forEach(x=>x.setAttribute('aria-pressed','false'));c.setAttribute('aria-pressed','true');pFilter=c.dataset.p;renderPrice();
-}));
-priceList.addEventListener('click',e=>{
-  const a=e.target.closest('[data-prodname]'); if(!a)return;
-  const n=a.dataset.prodname, memo=$('#fMemo');
-  $$('#prods input').forEach(i=>{
-    if((i.value==='사회자'&&/사회/.test(n))||(i.value==='축가'&&/축가/.test(n))||(i.value==='뮤지컬웨딩'&&/뮤지컬|팝페라/.test(n))||(i.value==='축무'&&/축무/.test(n))||(i.value==='기타'&&/클래식/.test(n)))i.checked=true;
-  });
-  if(!memo.value.includes(n))memo.value=(memo.value?memo.value+'\n':'')+`관심 상품: ${n}`;
-  syncMcPick();
-});
-renderPrice();
-
-/* ---------- Form ---------- */
-const selects=['#mc1','#mc2','#mc3'].map(s=>$(s));
-selects.forEach((s,i)=>{
-  s.innerHTML=`<option value="">${i+1}순위 미정</option>`+
-    `<optgroup label="여성 사회자">${FORM_MC.f.map(n=>`<option>${n}</option>`).join('')}</optgroup>`+
-    `<optgroup label="남성 사회자">${FORM_MC.m.map(n=>`<option>${n}</option>`).join('')}</optgroup>`;
-});
-function pickMC(name){
-  $$('#prods input').find(i=>i.value==='사회자').checked=true; syncMcPick();
-  if(!selects.some(s=>s.value===name)){const empty=selects.find(s=>!s.value)||selects[2];empty.value=name;}
-  $('#reserve').scrollIntoView({behavior:reduce?'auto':'smooth'});
-}
-const mcPick=$('#mcPick');
-function syncMcPick(){mcPick.hidden=!$$('#prods input').find(i=>i.value==='사회자').checked}
-$('#prods').addEventListener('change',syncMcPick);
-
-// 연락처 자동 하이픈
-$$('[data-tel]').forEach(i=>i.addEventListener('input',()=>{
-  const d=i.value.replace(/\D/g,'').slice(0,11);
-  i.value=d.length<4?d:d.length<8?`${d.slice(0,3)}-${d.slice(3)}`:`${d.slice(0,3)}-${d.slice(3,d.length-4)}-${d.slice(-4)}`;
-}));
-
-const form=$('#rsv');
-const valid=el=>el.dataset.tel!==undefined?/^01\d-\d{3,4}-\d{4}$/.test(el.value):!!el.value.trim();
-$$('[required]',form).forEach(el=>el.addEventListener('blur',()=>{if(el.value)el.closest('.fld').classList.toggle('err',!valid(el))}));
-$$('[required]',form).forEach(el=>el.addEventListener('input',()=>{if(el.closest('.fld').classList.contains('err')&&valid(el))el.closest('.fld').classList.remove('err')}));
-$('#agree').addEventListener('change',()=>$('#agreeErr').classList.remove('on'));
-form.addEventListener('submit',e=>{
-  e.preventDefault();
-  let first=null;
-  $$('[required]',form).forEach(el=>{const ok=valid(el);el.closest('.fld').classList.toggle('err',!ok);el.setAttribute('aria-invalid',!ok);if(!ok&&!first)first=el;});
-  const ag=$('#agree').checked; $('#agreeErr').classList.toggle('on',!ag); if(!ag&&!first)first=$('#agree');
-  if(first){first.focus();first.scrollIntoView({block:'center',behavior:reduce?'auto':'smooth'});return;}
-  // TODO: 실제 적용 시 기존 문의 게시판으로 전송
-  form.style.display='none'; const d=$('#done'); d.style.display='block'; d.focus();
-});
+/* ---------- 맨 위로 / 상담 메뉴 ---------- */
+const sc=$('#scroll'), up=$('#up');
+sc.addEventListener('scroll',()=>up.classList.toggle('on',sc.scrollTop>400),{passive:true});
+up.onclick=()=>sc.scrollTo({top:0});
+$('.bnav a[aria-current]').addEventListener('click',e=>{e.preventDefault();sc.scrollTo({top:0})});
+$('.hd-row a').addEventListener('click',e=>{e.preventDefault();sc.scrollTo({top:0})});
+const sheet=$('#sheet'), hb=$('#helpBtn');
+const setSheet=o=>{sheet.classList.toggle('open',o);sheet.setAttribute('aria-hidden',!o);hb.setAttribute('aria-expanded',o);(o?sheet.querySelector('.main'):hb).focus()};
+hb.onclick=()=>setSheet(true);
+sheet.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>setSheet(false));
+addEventListener('keydown',e=>{if(e.key==='Escape'&&sheet.classList.contains('open'))setSheet(false)});
 })();
 </script>
 </body>
